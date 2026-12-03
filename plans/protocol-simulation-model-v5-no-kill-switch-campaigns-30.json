@@ -1,0 +1,98 @@
+{
+  "schema_version": 5,
+  "search_days": 2100,
+  "holdout_days": 365,
+  "forward_days": 1095,
+  "campaigns_per_window": 30,
+  "hypotheses_per_campaign": 20,
+  "variations_per_hypothesis": 10,
+  "prior_trials": 1054,
+  "prior_trial_sources": {
+    "june": 654,
+    "original_codex": 200,
+    "planned_dry_run_rescores": 200
+  },
+  "calibration_windows": 1024,
+  "validation_windows": 1024,
+  "discovery_windows": 64,
+  "forward_records": 8192,
+  "calibration_seed": 1800000,
+  "validation_seed": 1810000,
+  "discovery_seed": 1820000,
+  "calibration_forward_seed": 1830000,
+  "validation_forward_seed": 1840000,
+  "discovery_forward_seed": 1850000,
+  "seed_rule": "each phase's windows and forward records use consecutive seeds from its declared seed plus 100000 times the scenario index; every range is disjoint from the others, from the other schema 5 models' seeds, from the schema 1, 3 and 4 runs' seeds, all of which lie below 600000, and from the unrecorded pilot's seeds, which lie at 9000000 and above",
+  "bound_grid": [
+    0.95
+  ],
+  "diagnostic_bound_if_calibration_fails": 0.95,
+  "planted_annual_alpha_sharpe": 2.5,
+  "annual_full_size_volatility": 1.0,
+  "loss_denominator": "each candidate's annualized raw search-period volatility, frozen before holdout; allocations expressed in one such full-size annual volatility unit",
+  "loss_measure": "sum of positive candidate terminal losses, with gains never offsetting other candidates' losses",
+  "forward_record": "one null run per seed: a synthetic market, common, hypothesis and variation shocks mixed as in the pipeline, plus the reference exposure; exposures fitted and the risk unit measured on the search period; the sizing rule follows the forward period after the holdout; the record's loss is its positive terminal loss in risk units",
+  "sleeve_fraction": 0.0,
+  "sleeve_scope": "excludes fixed-dollar live sleeve: conversion to a full-size volatility unit requires the operator's full-size capital budget",
+  "targets": {
+    "any_null_full_size": 0.05,
+    "mean_null_loss": 0.05,
+    "null_loss_quantile": 0.25
+  },
+  "uncertainty": "Wilson score upper at z for proportions. Mean null loss is the expected number of nulls admitted per window times the expected loss of an admitted null. The first is bounded by forward_slots times the Wilson upper of the per-window admitted share of slots; the second is the forward records' mean loss plus z sample standard errors; the bound is the product of both uppers. The 1-in-20 loss upper is zero when the Wilson upper of any null being admitted is below one minus the declared quantile probability, otherwise the exact binomial order-statistic upper at Phi(z). z and the quantile come from the window protocol settings.",
+  "split_check": "per scenario and bound, the direct mean window loss minus the split estimate must not exceed z standard errors, combining per-window direct minus split terms with the forward records' mean uncertainty; failing it fails the scenario's targets",
+  "calibration_rule": "checks the accepted 95% bound at 30 campaigns with the holdout kill switch disabled; validation and discovery run at 95% whether or not that check passes, and the targets hold at this scope only if both pass",
+  "finite_campaign_scope": "30 campaigns per window, 6,000 trials beyond the prior trials; chaining beyond them is outside this finite scenario",
+  "scenarios": [
+    {
+      "name": "reference",
+      "tail_degrees": 3.0,
+      "serial_correlation": 0.0
+    },
+    {
+      "name": "persistent",
+      "tail_degrees": 3.0,
+      "serial_correlation": 0.8
+    },
+    {
+      "name": "heavier_tails",
+      "tail_degrees": 2.5,
+      "serial_correlation": 0.0
+    }
+  ],
+  "garch": {
+    "alpha": 0.05,
+    "beta": 0.9
+  },
+  "coin_pair_correlation": 0.6,
+  "within_hypothesis_correlation": 0.9,
+  "eligible_coins_start": 20,
+  "eligible_coins_end": 100,
+  "daily_round_trip_turnover": 0.15,
+  "daily_coin_volatility": 0.02,
+  "coin_return_lower_bound": -0.95,
+  "strategy_common_correlation": 0.15,
+  "reference_exposure": [
+    0.5,
+    0.2,
+    0.1
+  ],
+  "start_date": "2020-01-01",
+  "monthly_review": "Timing comes from frozen window settings; a review observes only elapsed daily closes and changes exposure for the following day.",
+  "garch_burn_in_days": 365,
+  "statistic_conventions": {
+    "standard_deviation": "sample standard deviation, ddof=1",
+    "moments": "population central skewness and Pearson kurtosis",
+    "effective_sample": "least-squares AR(1) on the centered series with the coefficient capped at +-0.97, Bartlett Newey-West on its residuals with floor(4(T/100)^(2/9)) lags divided by the residual count, recolored by 1/(1-rho)^2; n_eff is the centered sum of squares over that long-run variance",
+    "single_trial_luck": "zero for N=1",
+    "degeneracy": "invalid or nonpositive variance or n_eff<=1 fails G1 and receives no forward size",
+    "drawdown": "initial peak zero; forward checks from day2; equality tolerance relative1e-12 and absolute0",
+    "momentum_ranking": "Lookback and lag come from frozen window settings; ranking uses completed daily closes before rebalancing.",
+    "pbo": "The frozen block count determines contiguous numpy.array_split blocks; selection-half fit freezes exposures on the held half; lexical selection ties and worst held-rank ties.",
+    "consistency": "G3 counts only calendar half-years that lie entirely inside the search period"
+  },
+  "simulation_scope": "synthetic daily strategy P&L after base funding and fees, with fixed reference exposure and correlated hypothesis and variation shocks; coin P&L allocated equally over currently eligible coins; does not establish that any real strategy earns its planted edge",
+  "edge_decay": "none",
+  "holdout_kill_switch": false,
+  "holdout_overlap": "worst case of research models that remember the holdout: every candidate read on the holdout passes the kill switch, its holdout checks are still recorded, and forward slots and sizing are unchanged"
+}

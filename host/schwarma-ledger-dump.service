@@ -1,0 +1,11 @@
+[Unit]
+Description=Dump the schwarma trial ledger into /srv/schwarma/backups
+After=postgresql@18-schwarma.service
+OnFailure=schwarma-alert@%n.service
+
+[Service]
+Type=oneshot
+User=postgres
+Environment=PGCLUSTER=18/schwarma
+ExecStart=/usr/local/lib/schwarma/ledger-dump.sh /srv/schwarma/backups schwarma
+Slice=schwarma.slice

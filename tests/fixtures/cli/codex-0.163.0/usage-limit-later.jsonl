@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a159dc-bca2-7c50-bb7a-5a9948ab7a46"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:41529/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:41529/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:41529/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:41529/backend-api/codex/responses)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: Unknown error, url: wss://localhost:41529/backend-api/codex/responses"}}
+{"type":"error","message":"You’ve hit your usage limit. Visit https://chatgpt.com/settings/usage to purchase more credits or try again at Oct 23rd, 2026 3:08 PM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Visit https://chatgpt.com/settings/usage to purchase more credits or try again at Oct 23rd, 2026 3:08 PM."}}

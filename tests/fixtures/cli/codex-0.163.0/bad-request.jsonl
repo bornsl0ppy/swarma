@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a159dd-4b36-7803-a748-5eaf38db395a"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:34623/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:34623/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:34623/backend-api/codex/responses)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 404 Not Found: Unknown error, url: wss://localhost:34623/backend-api/codex/responses)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: Unknown error, url: wss://localhost:34623/backend-api/codex/responses"}}
+{"type":"error","message":"{\"error\": {\"message\": \"Unsupported parameter: 'reasoning.effort' is not supported with this model.\", \"type\": \"invalid_request_error\", \"param\": \"reasoning.effort\", \"code\": \"unsupported_parameter\"}}"}
+{"type":"turn.failed","error":{"message":"{\"error\": {\"message\": \"Unsupported parameter: 'reasoning.effort' is not supported with this model.\", \"type\": \"invalid_request_error\", \"param\": \"reasoning.effort\", \"code\": \"unsupported_parameter\"}}"}}

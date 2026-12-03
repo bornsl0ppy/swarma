@@ -1,0 +1,15 @@
+[Unit]
+Description=Tell the operator on Telegram that %i failed
+StartLimitIntervalSec=1h
+StartLimitBurst=10
+
+[Service]
+Type=oneshot
+User=schwarma-bot
+WorkingDirectory=/opt/schwarma
+EnvironmentFile=/etc/schwarma/bot.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/schwarma/.venv/bin/python -m operator_bot alert %i
+Restart=on-failure
+RestartSec=60
+Slice=schwarma.slice

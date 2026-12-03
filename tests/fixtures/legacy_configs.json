@@ -1,0 +1,1802 @@
+[
+  {
+    "params": {
+      "horizon": 8,
+      "lookback": 48,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 6,
+      "lookback": 24,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 6,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.03
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 8,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 20,
+      "threshold": 0.25
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 6,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 6,
+      "lookback": 12,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.035
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.03
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.03
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 5,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 6,
+      "lookback": 24,
+      "threshold": 0.03
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 20,
+      "threshold": 0.3
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 18,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 20,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 8,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 6,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 6,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.03
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 10,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.1
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.3
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 16,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.01
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 5,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 20,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 10,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.01
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "momentum",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 12,
+      "threshold": 0.02
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 3,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 20,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 20,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 1,
+      "lookback": 5,
+      "threshold": 0.025
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 2,
+      "lookback": 7,
+      "threshold": 0.025
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1d"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 24,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "4h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 3,
+      "lookback": 12,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 24,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 48,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "1h"
+  },
+  {
+    "params": {
+      "horizon": 8,
+      "lookback": 32,
+      "threshold": 0.015
+    },
+    "strategy_type": "momentum",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 4,
+      "lookback": 32,
+      "threshold": 0.015
+    },
+    "strategy_type": "mean_reversion",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 8,
+      "lookback": 48,
+      "threshold": 0.005
+    },
+    "strategy_type": "trend_following",
+    "timeframe": "15m"
+  },
+  {
+    "params": {
+      "horizon": 8,
+      "lookback": 32,
+      "threshold": 0.2
+    },
+    "strategy_type": "breakout",
+    "timeframe": "15m"
+  }
+]

@@ -1,0 +1,38 @@
+# The pinned model CLIs, installed as /etc/schwarma/cli-pins.toml (root 0644).
+# install-host.sh downloads each source, checks source_sha256, takes member out of a tarball, and installs the file at
+# path (root 0755) when its sha256 matches. schwarma-ask runs a CLI only while every file of its pin still matches.
+# Never install either CLI through npm.
+
+# Codex: GitHub release rust-v0.163.0 (tag commit 129b8ec7ee6f4511557a4856279f529025c25af4, 2026-10-15), whose API
+# lists these digests. Codex looks for codex-code-mode-host beside its own executable; without it, Code Mode and so
+# the paper tool fail closed.
+[codex]
+version = "0.163.0"
+executable = "/opt/codex/0.163.0/codex"
+
+[[codex.files]]
+path = "/opt/codex/0.163.0/codex"
+sha256 = "399ff69c431c066e40de318fba45c2b07f45a76b19939d247ee4828fc70c4215"
+source = "https://github.com/openai/codex/releases/download/rust-v0.163.0/codex-x86_64-unknown-linux-musl.tar.gz"
+source_sha256 = "beb339e8ecd9ba057a6bb2dc81ad8ca474812edfbf0fc5056ca818797648dde4"
+member = "codex-x86_64-unknown-linux-musl"
+
+[[codex.files]]
+path = "/opt/codex/0.163.0/codex-code-mode-host"
+sha256 = "8724d73ec190536233ab4628d24a071bfbcf27e5124f08fe35129f26fe48b916"
+source = "https://github.com/openai/codex/releases/download/rust-v0.163.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
+source_sha256 = "314263128ba6592e7e807c265deeaf928a692b72dcbfeb5e0b20c9423b703529"
+member = "codex-code-mode-host-x86_64-unknown-linux-musl"
+
+# Claude Code: native build 2.1.304 (stable and latest on 2026-10-20, built 2026-10-19). The binary's sha256 is the
+# linux-x64 checksum in its manifest.json (sha256 af58db0cba5068ca3a3541e0b168d048531f039a76eede77d8f3b58d8d2fd9ba),
+# whose detached signature verifies against Anthropic's release key 31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE.
+[claude]
+version = "2.1.304"
+executable = "/opt/claude/2.1.304/claude"
+
+[[claude.files]]
+path = "/opt/claude/2.1.304/claude"
+sha256 = "ea0f135784631619a7a409d07322ecec964f9cc4fd377508ed1ba3f141f27912"
+source = "https://downloads.claude.ai/claude-code-releases/2.1.304/linux-x64/claude"
+source_sha256 = "ea0f135784631619a7a409d07322ecec964f9cc4fd377508ed1ba3f141f27912"

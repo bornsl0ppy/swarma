@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wVNYOz2a4WfeQ71hqUh3cBWOPK4</id>
+  <title>arXiv Query: search_query=&amp;id_list=1512.01730v1&amp;start=0&amp;max_results=1</title>
+  <updated>2026-10-20T14:58:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=1&amp;id_list=1512.01730v1" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1512.01730v1</id>
+    <title>Security Risks in Mechanical Engineering Industries</title>
+    <updated>2015-11-30T22:18:35Z</updated>
+    <link href="https://arxiv.org/abs/1512.01730v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1512.01730v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inherent in any organization are security risks and barriers that must be understood, analyzed, and minimized in order to prepare for and perpetuate future growth and return on investment within the business. Likewise, company leaders must determine the security health of the organization and routinely review the potential threats that are ever changing in this new global economy. Once these risks are outlined, the cost and potential damage must be weighed before action is implemented. This paper will address the modern problems of securing information technology (IT) of a mechanical engineering enterprise, which can be applied to other modern industries.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-30T22:18:35Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Karen Benson</name>
+    </author>
+    <author>
+      <name>Shawon Rahman</name>
+    </author>
+    <arxiv:doi>10.5121/ijcses.2011.2306</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/ijcses.2011.2306" title="doi"/>
+  </entry>
+</feed>

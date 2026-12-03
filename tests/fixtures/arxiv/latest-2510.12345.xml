@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/c3eo6GW077l73KJUx/FsXqGU/sI</id>
+  <title>arXiv Query: search_query=&amp;id_list=2510.12345&amp;start=0&amp;max_results=1</title>
+  <updated>2026-10-20T14:58:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=1&amp;id_list=2510.12345" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2510.12345v2</id>
+    <title>Carleman Estimates for Backward Anisotropic Stochastic Parabolic Equations with General Dynamic Boundary Conditions and Applications</title>
+    <updated>2026-02-14T13:20:47Z</updated>
+    <link href="https://arxiv.org/abs/2510.12345v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.12345v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate a backward anisotropic stochastic parabolic equation with general dynamic boundary conditions, where the drift involves both $\mathbb{L}^2$ and $\mathbb{H}^{-1}$ bulk--surface terms. We first establish the well-posedness of this equation. Subsequently, we derive a new Carleman estimate through a two-step approach. In the first step, using a weighted identity method together with a careful treatment of the boundary integral terms arising from the dynamic boundary conditions, we obtain an intermediate Carleman estimate for backward anisotropic stochastic parabolic equations without weak divergence source terms. In the second step, a duality method combined with suitable optimization techniques is employed to incorporate the weak divergence source terms. As applications of the derived Carleman estimate, we address two control problems. First, we establish null controllability for forward anisotropic stochastic parabolic equations with general dynamic boundary conditions. These equations involve both reaction and convection terms, with adapted, bounded stochastic bulk--surface coefficients. Moreover, we provide an explicit estimate of the null controllability cost, i.e., a bound on the minimal norm of controls required to drive the system to zero at the terminal time $T$. Second, we study an insensitizing control problem for this class of equations. The goal is to determine controls for systems with partially unknown initial data such that a given energy functional remains insensitive to small perturbations of these data. In this work, the functional involves the norm of the state over a localized bulk--surface region, together with the norm of its tangential gradient over a localized boundary region.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-14T09:57:35Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Said Boulite</name>
+    </author>
+    <author>
+      <name>Abdellatif Elgrou</name>
+    </author>
+    <author>
+      <name>Lahcen Maniar</name>
+    </author>
+    <author>
+      <name>Abdelaziz Rhandi</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,8 @@
+[Unit]
+Description=Every schwarma process under one memory cap: the ledger cluster, the runner and its model calls, the bot, window builds, verification jobs and confirmation
+Before=slices.target
+
+[Slice]
+MemoryMax=40G
+CPUWeight=20
+IOWeight=20

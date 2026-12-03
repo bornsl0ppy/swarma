@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8vcKgh/czRO44HNFjMxOjY46YxM</id>
+  <title>arXiv Query: search_query=&amp;id_list=2310.11771v1,2310.11771v2&amp;start=0&amp;max_results=2</title>
+  <updated>2026-10-20T14:58:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=2&amp;id_list=2310.11771v1,2310.11771v2" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11771v2</id>
+    <title>Perpetual Futures Pricing</title>
+    <updated>2024-09-04T09:59:43Z</updated>
+    <link href="https://arxiv.org/abs/2310.11771v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11771v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are contracts without expiration date in which the anchoring of the futures price to the spot price is ensured by periodic funding payments from long to short. We derive explicit expressions for the no-arbitrage price of various perpetual contracts, including linear, inverse, and quantos futures in both discrete and continuous-time. In particular, we show that the futures price is given by the risk-neutral expectation of the spot sampled at a random time that reflects the intensity of the price anchoring. Furthermore, we identify funding specifications that guarantee the coincidence of futures and spot prices, and show that for such specifications perpetual futures contracts can be replicated by dynamic trading in primitive securities.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-18T07:57:37Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Damien Ackerer</name>
+    </author>
+    <author>
+      <name>Julien Hugonnier</name>
+    </author>
+    <author>
+      <name>Urban Jermann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11771v1</id>
+    <title>Perpetual Futures Pricing</title>
+    <updated>2023-10-18T07:57:37Z</updated>
+    <link href="https://arxiv.org/abs/2310.11771v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11771v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are contracts without expiration date in which the anchoring of the futures price to the spot price is ensured by periodic funding payments from long to short. We derive explicit expressions for the no-arbitrage price of various perpetual contracts, including linear, inverse, and quantos futures in both discrete and continuous-time. In particular, we show that the futures price is given by the risk-neutral expectation of the spot sampled at a random time that reflects the intensity of the price anchoring. Furthermore, we identify funding specifications that guarantee the coincidence of futures and spot prices, and show that for such specifications perpetual futures contracts can be replicated by dynamic trading in primitive securities.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-18T07:57:37Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Damien Ackerer</name>
+    </author>
+    <author>
+      <name>Julien Hugonnier</name>
+    </author>
+    <author>
+      <name>Urban Jermann</name>
+    </author>
+  </entry>
+</feed>

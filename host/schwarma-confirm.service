@@ -1,0 +1,43 @@
+# Installed but never enabled by install-host.sh: window 1's confirmation runs only after phase 9 and its refreeze.
+# Enabling it then adds a drop-in, /etc/systemd/system/schwarma-confirm.service.d/snapshots.conf, setting
+# EXPLORATION_MANIFEST_SHA256 and CONFIRMATION_MANIFEST_SHA256 to the hashes of window 1's two snapshots. The sandbox
+# lets the service read its code and both snapshots, reach the ledger's socket and nothing else, and write nothing the
+# runner reads.
+[Unit]
+Description=Read window 1's candidates once on the sealed holdout and route the survivors into forward slots
+Wants=postgresql@18-schwarma.service
+After=postgresql@18-schwarma.service
+StartLimitIntervalSec=1h
+StartLimitBurst=5
+OnFailure=schwarma-alert@%n.service
+
+[Service]
+Type=simple
+User=schwarma-confirm
+WorkingDirectory=/opt/schwarma
+Environment=PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+ExecStart=/opt/schwarma/.venv/bin/python -m swarms.trading.confirmation --window window-1 \
+    --exploration /srv/schwarma/data/historical/binance/exploration/window-1 \
+    --exploration-sha256 ${EXPLORATION_MANIFEST_SHA256} \
+    --confirmation /srv/schwarma/data/historical/binance/confirmation/window-1 \
+    --confirmation-sha256 ${CONFIRMATION_MANIFEST_SHA256}
+Restart=on-failure
+RestartSec=60
+RestartPreventExitStatus=78
+OOMScoreAdjust=900
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadOnlyPaths=/srv/schwarma/data/historical/binance/exploration /srv/schwarma/data/historical/binance/confirmation
+PrivateTmp=yes
+PrivateIPC=yes
+TemporaryFileSystem=/dev/shm:mode=1777
+TemporaryFileSystem=/run
+BindReadOnlyPaths=/run/postgresql
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+IPAddressDeny=any
+Slice=schwarma.slice
+
+[Install]
+WantedBy=multi-user.target

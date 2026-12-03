@@ -1,0 +1,21 @@
+[project]
+name = "schwarma"
+version = "0.1.0"
+description = "Directional strategy research on cryptocurrency perpetuals."
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pydantic>=2.12",
+    "numpy>=2.4",
+    "pandas>=3.0",
+    "scipy>=1.17",
+    "pyarrow>=21",
+    "psycopg[binary]>=3.2",
+    # pandas evaluates arrays over a million elements with numexpr, whose x ** 2 differs from numpy's in the last bit
+    "numexpr>=2.14",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false

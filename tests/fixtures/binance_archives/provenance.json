@@ -1,0 +1,44 @@
+{
+  "retrieved": "2026-10-09",
+  "sources": [
+    {
+      "file": "klines-BTCUSDT-1h-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2024-01-01.zip",
+      "sha256": "09a24635f090c9b2ab17f4a61aa3c4d262a7ccc88e96ff0199ce66a54a8ab66b"
+    },
+    {
+      "file": "klines-BTCUSDT-4h-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/4h/BTCUSDT-4h-2024-01-01.zip",
+      "sha256": "4e055be4f2ba3821be84b8a6e58fac2153e1ab1d88fae20aa56fa529519d58e1"
+    },
+    {
+      "file": "klines-BTCUSDT-1d-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1d/BTCUSDT-1d-2024-01-01.zip",
+      "sha256": "7d98fe904ac7ccb3df3de21e68553c1f803e6dee3340b36b24956c4a726c2972"
+    },
+    {
+      "file": "markPriceKlines-BTCUSDT-1h-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-01-01.zip",
+      "sha256": "24b7777813d88ed601cf53a4a01baf7cdcb88759a2402e151cc5c52ef2b9f0a8"
+    },
+    {
+      "file": "premiumIndexKlines-BTCUSDT-1h-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/premiumIndexKlines/BTCUSDT/1h/BTCUSDT-1h-2024-01-01.zip",
+      "sha256": "6555c352ed4e20445d967487e37a393fccda4e992118fade44d22a8cbeb9ba00"
+    },
+    {
+      "file": "fundingRate-BTCUSDT-fundingRate-2024-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip",
+      "sha256": "3e0d30870672aa8f0f937881056e3cfd55913ae5c780cd50b33f2763aa0ba58e"
+    },
+    {
+      "file": "metrics-BTCUSDT-metrics-2024-01-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2024-01-01.zip",
+      "sha256": "08bd122b32cf7aa8b35e985c069117c17dc2ea4a138a66e5fb9a1064b290d6c1"
+    }
+  ],
+  "documentation": [
+    "https://github.com/binance/binance-public-data",
+    "https://github.com/binance/binance-public-data/issues/491"
+  ]
+}

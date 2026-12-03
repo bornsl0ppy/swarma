@@ -1,0 +1,3096 @@
+{
+  "analysis": "live-timing-replay",
+  "code_version": "0a4ba10dc10c6d0a8ca34a4e87df69c5c374ae13f5422b8320c89168ab6852af",
+  "commit": "60532464672ba55ca866a631fc0f5a705bfc193c",
+  "data_code": {
+    "changed": [
+      "swarms/trading/binance_archives.py",
+      "swarms/trading/confirmation_data.py",
+      "swarms/trading/execution.py",
+      "swarms/trading/exploration_data.py",
+      "swarms/trading/snapshots.py"
+    ],
+    "frozen": {
+      "pyproject.toml": "aac2f02a569828c4bae30524e074d480afb6f58cc02516cfcd4ef87edbb6ef97",
+      "scripts/build_window.py": "8780ec3d393141b7a5e16f3f05831e019ae947af7ef43b6036b6260ccab04070",
+      "swarms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swarms/trading/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swarms/trading/binance_archives.py": "bab980551e282590cf135267da1887935b15100e7ab60ea9293d0b490e7b3ba5",
+      "swarms/trading/causality.py": "be85cf996c12f0d4e08db5dde57ed37770d29ae0b5dc0ecb544fcd2a873b2a74",
+      "swarms/trading/confirmation_data.py": "40bbd3634aa4f6f0dea1a2a178ba7e3b67f053ed768b91850eb98d35b0c60bc9",
+      "swarms/trading/execution.py": "360f11a3424eebf500d74048a40fd9e9eb7826b6ca30d4cfe5678da2eed515f5",
+      "swarms/trading/exploration_data.py": "1e877f69db4c884f6baff653862ae7139fd2fb9aa88331ce5afd742aa84c0fac",
+      "swarms/trading/protocol_settings.py": "fc8bef34b6d707f53c620307b9393d4a1b6c6d8d4f9b915cb9b5025772135906",
+      "swarms/trading/results.py": "80d26d9cfa2614f7477fa657ad04aced4f6d13c3000912ec772944f4e0b88e9d",
+      "swarms/trading/snapshots.py": "1300bcce9091d8aba18e34a69d4c2510adc8b280b71196b52dd489f18cf043b5",
+      "swarms/trading/strategy_inputs.py": "884ac746ebaaec2465e02b70a4d05eb1c2a165978b57a568508616692887b763",
+      "swarms/trading/universe.py": "9e280ab586b6a6f3c29344e8115e97b7e201b6cd45dd888eb7b9de3f58b774f5",
+      "swarms/trading/window_builder.py": "ea334453ef5003b7faf80f64f1005ef6ec2890b37906dd9eb85737895ac45345",
+      "swarms/trading/window_manifest.py": "ce0c4538ec8dc18dea878f38819127ecb1f0380a8685137384b1e23d9a29299e",
+      "uv.lock": "a05e6f5eeaf1b592ad31e6e3044232516ce7bae3497c0f490ebba4e091c137ae"
+    },
+    "running": {
+      "pyproject.toml": "aac2f02a569828c4bae30524e074d480afb6f58cc02516cfcd4ef87edbb6ef97",
+      "scripts/build_window.py": "8780ec3d393141b7a5e16f3f05831e019ae947af7ef43b6036b6260ccab04070",
+      "swarms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swarms/trading/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swarms/trading/binance_archives.py": "b48e7500f5adac3817044886e25d4718ba891787313f2d42de1ecb2dbfaa4cf0",
+      "swarms/trading/causality.py": "be85cf996c12f0d4e08db5dde57ed37770d29ae0b5dc0ecb544fcd2a873b2a74",
+      "swarms/trading/confirmation_data.py": "60f93a5c5cbc55e2d2430addcf9cc3516119051be9bf16ed633874cab448a9fa",
+      "swarms/trading/execution.py": "51352edb7eba72589d7909eef4d7c4bfbbe6495817e0dcdd32f6cb10c37f7421",
+      "swarms/trading/exploration_data.py": "e74f724d583d3c6251b1d0d978f3202529871d168d685b185a3a582f0e5804ab",
+      "swarms/trading/protocol_settings.py": "fc8bef34b6d707f53c620307b9393d4a1b6c6d8d4f9b915cb9b5025772135906",
+      "swarms/trading/results.py": "80d26d9cfa2614f7477fa657ad04aced4f6d13c3000912ec772944f4e0b88e9d",
+      "swarms/trading/snapshots.py": "c6a5b272e8a97eb5d712be8d7e98bcd8c46f40732c6444427215627418fc7988",
+      "swarms/trading/strategy_inputs.py": "884ac746ebaaec2465e02b70a4d05eb1c2a165978b57a568508616692887b763",
+      "swarms/trading/universe.py": "9e280ab586b6a6f3c29344e8115e97b7e201b6cd45dd888eb7b9de3f58b774f5",
+      "swarms/trading/window_builder.py": "ea334453ef5003b7faf80f64f1005ef6ec2890b37906dd9eb85737895ac45345",
+      "swarms/trading/window_manifest.py": "ce0c4538ec8dc18dea878f38819127ecb1f0380a8685137384b1e23d9a29299e",
+      "uv.lock": "a05e6f5eeaf1b592ad31e6e3044232516ce7bae3497c0f490ebba4e091c137ae"
+    }
+  },
+  "data_code_override": "live-timing-replay",
+  "data_code_sha256": "2b9ae002e4b00c6814b45bbdf821c42781ae34325c30d64dd3ea6878d5b689f7",
+  "minutes": {
+    "absent_days": 0,
+    "archive_files": 14676,
+    "daily_files": 4602,
+    "invalid_days": 0,
+    "monthly_files": 10074,
+    "receipts_sha256": "2868b50eb177282282b97cfd132a6b519bfa6d958414f3dd4239eda34bccfc9e"
+  },
+  "strategies": {
+    "bounce": {
+      "holdout": {
+        "archive_files": {
+          "fallback_days": 0,
+          "read": 129
+        },
+        "code_version": "0a4ba10dc10c6d0a8ca34a4e87df69c5c374ae13f5422b8320c89168ab6852af",
+        "commit": "60532464672ba55ca866a631fc0f5a705bfc193c",
+        "data": "holdout",
+        "data_code_override": "live-timing-replay",
+        "data_code_sha256": "2b9ae002e4b00c6814b45bbdf821c42781ae34325c30d64dd3ea6878d5b689f7",
+        "diagnostics": {
+          "by_coin": {
+            "0GUSDT": 4.8556891901234346e-05,
+            "ACEUSDT": -0.0017008267838449294,
+            "AIGENSYNUSDT": 8.652365833871052e-05,
+            "AKEUSDT": -0.00953764172335601,
+            "API3USDT": 0.001000248746231675,
+            "APTUSDT": 0.00017640349877077604,
+            "ARIAUSDT": -0.0026311865172524516,
+            "ATOMUSDT": 7.083245902044031e-05,
+            "ATUSDT": -3.602678571428573e-05,
+            "AUCTIONUSDT": 0.00014728640935075249,
+            "AVNTUSDT": -0.0010525346155684616,
+            "AXSUSDT": 0.0015554584584462768,
+            "BANKUSDT": 0.0010025586964433114,
+            "BEATUSDT": 0.0004241850556022351,
+            "BERAUSDT": -0.0003343208266937078,
+            "BICOUSDT": -0.0008771876018869576,
+            "BIOUSDT": 9.614932375340507e-05,
+            "BREVUSDT": -0.0006300608223500402,
+            "CAPUSDT": 0.0002586411602054053,
+            "CLOUSDT": 0.0010972501929002467,
+            "COMPUSDT": -9.4348743666946e-05,
+            "CUSDT": -0.0003736339593425189,
+            "DASHUSDT": -0.000867362623505208,
+            "DEGOUSDT": 0.0005077330087961747,
+            "DENTUSDT": 0.00010965154867256604,
+            "DEXEUSDT": 0.0035134297952593638,
+            "DUSKUSDT": -0.00024139855562047463,
+            "EDENUSDT": -0.0011102593368485698,
+            "ENJUSDT": -0.0004091596367086283,
+            "ENSOUSDT": 0.0008782833477382803,
+            "EPICUSDT": -0.001366887375835268,
+            "FIDAUSDT": -0.0011600925557363356,
+            "FLOWUSDT": -7.999999999999905e-06,
+            "FOLKSUSDT": -0.002324341755899406,
+            "GUAUSDT": 0.0007085383813528363,
+            "GWEIUSDT": -0.0018821583045466222,
+            "HEMIUSDT": -0.0003132955222833905,
+            "HOMEUSDT": -0.0001360070787240349,
+            "HUMAUSDT": 0.000134320259336161,
+            "HUSDT": 0.00029623580745996277,
+            "ICNTUSDT": 0.0009130177529703802,
+            "ICPUSDT": 0.0002467428257010534,
+            "IDUSDT": 0.00012781593406593377,
+            "INJUSDT": -0.000253547370330761,
+            "IPUSDT": 0.0001673222401461413,
+            "JELLYJELLYUSDT": 0.0014966854383575384,
+            "JTOUSDT": 0.00032288539604239817,
+            "KAITOUSDT": 0.0024793158013795683,
+            "KATUSDT": -0.00019177938764837588,
+            "KAVAUSDT": 0.0008530437648598832,
+            "KITEUSDT": 0.0005018426530460243,
+            "LABUSDT": 0.0008893475817710678,
+            "LAUSDT": -0.00010094853685233706,
+            "LIGHTUSDT": -0.0005231792057116887,
+            "LPTUSDT": 0.0003297916011111705,
+            "LYNUSDT": 0.0004545766513971272,
+            "MAVUSDT": 0.00042968045226704575,
+            "MERLUSDT": -0.00036820871377558125,
+            "MMTUSDT": 0.0004979478359604595,
+            "MYXUSDT": 0.0007003431226651323,
+            "NMRUSDT": 3.540573255583963e-05,
+            "NOMUSDT": -8.523344022404883e-06,
+            "OMUSDT": 0.0010731068321275267,
+            "ONGUSDT": 0.00015253053954367813,
+            "OPENUSDT": 0.0007438732419210589,
+            "ORCAUSDT": 0.0004662888876438144,
+            "PIEVERSEUSDT": 0.0011516136309726488,
+            "PIPPINUSDT": 0.003964795243999013,
+            "PIXELUSDT": -0.00011199980273910857,
+            "PLAYUSDT": 0.0025856371126728546,
+            "PLUMEUSDT": 0.0003414248534503777,
+            "PORTALUSDT": 0.00018033655217373525,
+            "POWERUSDT": -0.002789065591054996,
+            "PTBUSDT": 0.0007079809758070318,
+            "RESOLVUSDT": 0.001394059363902119,
+            "RIFUSDT": -2.117511451841051e-05,
+            "RIVERUSDT": 0.0011507788893208267,
+            "SAGAUSDT": 0.00033089194061879746,
+            "SAHARAUSDT": -0.0004097590016254862,
+            "SAPIENUSDT": -7.516655157251012e-05,
+            "SENTUSDT": -0.0008933349660047798,
+            "SIGNUSDT": -0.0008166956223460526,
+            "SKLUSDT": 0.0004937579728818686,
+            "SKRUSDT": -0.0006388092681100636,
+            "SOMIUSDT": 0.0001120850112900932,
+            "SOONUSDT": -7.512577897640836e-05,
+            "STABLEUSDT": 0.0009978386013054913,
+            "TLMUSDT": -0.0006363442993140181,
+            "TONUSDT": -0.000561543980672454,
+            "TUTUSDT": -0.0006744626509381854,
+            "VANRYUSDT": 0.0002986143157473526,
+            "ZBTUSDT": -0.0008974168001302954,
+            "ZILUSDT": 1.042174219046155e-05,
+            "ZKPUSDT": -0.0026541004097673402,
+            "ZKUSDT": -8.321871823786048e-05,
+            "ZORAUSDT": 0.00021173701009873216
+          },
+          "by_entry_year": {
+            "2025": {
+              "fees": 0.000612194734147208,
+              "funding": -0.001321854260306283,
+              "gross_bp_of_stake": 90.77953847247102,
+              "net_bp_of_stake": 80.8356636764716,
+              "price": 0.006910697297984046,
+              "stake": 0.6156500827962004,
+              "trades": 116
+            },
+            "2026": {
+              "fees": 0.002792273020822147,
+              "funding": -0.004661140724591572,
+              "gross_bp_of_stake": -11.201889069933392,
+              "net_bp_of_stake": -21.196092779473826,
+              "price": 0.0015314534036938673,
+              "stake": 2.7938924420328277,
+              "trades": 324
+            }
+          },
+          "by_interval": {
+            "4h": -0.0012329782209730676,
+            "8h": 0.0002876661827837608
+          },
+          "by_leg": {
+            "long": -0.000561543980672454,
+            "short": -0.0003837680575168551
+          },
+          "by_month": {
+            "2025-10": 0.00413186332830537,
+            "2025-11": 0.0034196739958940385,
+            "2025-12": -0.002574889020668866,
+            "2026-01": 0.001615660412271552,
+            "2026-02": -0.0010377691897591366,
+            "2026-03": 0.0033315213046471222,
+            "2026-04": -0.0022070718027961565,
+            "2026-05": 0.00014363446804850006,
+            "2026-06": 0.002277346278410723,
+            "2026-07": 0.0007522638537801663,
+            "2026-08": -0.00015697497713225482,
+            "2026-09": -0.010640570689190368
+          },
+          "fees": 0.0034044677549693544,
+          "funding": -0.005982994984897855,
+          "price": 0.008442150701677904,
+          "trades": 440
+        },
+        "fills": {
+          "fallback": 0,
+          "stamp": 480
+        },
+        "flags": {
+          "delisting_fallback": 1
+        },
+        "gates": {
+          "G2": false,
+          "G5": true,
+          "G7": false,
+          "G9": false
+        },
+        "numbers": {
+          "G2": {
+            "stressed_return": -0.004349779793158669
+          },
+          "G5": {
+            "drawdown": 0.01283803747233437,
+            "limit": 0.034332229049873056
+          },
+          "G7": {
+            "without_best_days": -0.013658694689173898,
+            "without_best_month": -0.0050771753664946885
+          },
+          "G9": {
+            "without_best_coin": -0.0049101072821883425
+          }
+        },
+        "passed": false,
+        "preflight": {
+          "admitted": true,
+          "checked_by_the_build": [
+            "funding"
+          ],
+          "fallback_requires_preflight": false,
+          "holdout_end": "2026-10-01T00:00:00+00:00",
+          "holdout_start": "2025-10-01T00:00:00+00:00",
+          "recorded_unknowns": {
+            "premium_index": {
+              "declared": 16,
+              "partial_hour": 4,
+              "tolerated": 16000
+            }
+          },
+          "requested_venue": "binance",
+          "required_inputs": [
+            "klines",
+            "mark_prices",
+            "premium_index"
+          ],
+          "selected_venue": "binance"
+        },
+        "receipts_sha256": "8024f54982034e0bb15cb7f8d00870c607cded68a021a33e75074021309f1873",
+        "replays": "65e4c11a-8105-4c51-8cc7-6340bc87125d",
+        "returns_sha256": "fa0d4e3e8ff7d86830c65ea4885b4d9fab7075a8fddf81a2c8599e84bcc07049",
+        "set": "bounce"
+      },
+      "outcome": "dead",
+      "search": {
+        "batch": {
+          "48de1ec0-f2b3-4aee-9217-59a5959f511d": {
+            "dsr": 0.008109801960339766,
+            "fills": {
+              "fallback": 0,
+              "stamp": 799
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.43261751452041536,
+                "daily_sharpe": 0.022644235643150455,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.008109801960339766,
+                "effective_sample": 1796.8306700020823,
+                "exposures": {
+                  "B": 0.0002217398203288655,
+                  "M_LS": 0.0010756956661280605
+                },
+                "kurtosis": 167.80751616259258,
+                "luck_sharpe": 0.0813281592117475,
+                "skewness": -2.1550414782322482,
+                "standard_error": 0.024411597811270662
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.01256707377985435
+                },
+                "G5": {
+                  "drawdown": 0.01464128086931109,
+                  "limit": 0.018448969296247442
+                },
+                "G7": {
+                  "without_best_days": -0.0015321058538686379,
+                  "without_best_month": 0.009058355931883522
+                },
+                "G9": {
+                  "without_best_coin": 0.013244795627017098
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.46305170365278175,
+                "daily_sharpe": 0.024237233908802024,
+                "effective_sample": 1797.9164246067246,
+                "kurtosis": 170.83126222262746,
+                "skewness": -2.340091707493026,
+                "standard_error": 0.02453472692027826
+              },
+              "stressed_return": 0.01256707377985435,
+              "total_return": 0.019660203827788367
+            },
+            "status": "completed"
+          },
+          "65e4c11a-8105-4c51-8cc7-6340bc87125d": {
+            "dsr": 0.041872433895222785,
+            "fills": {
+              "fallback": 0,
+              "stamp": 706
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": false,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.6961416960338105,
+                "daily_sharpe": 0.03643772172166213,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.041872433895222785,
+                "effective_sample": 2290.786560999166,
+                "exposures": {
+                  "B": -0.0010364594592282498,
+                  "M_LS": 0.004433336585259942
+                },
+                "kurtosis": 114.34078076537065,
+                "luck_sharpe": 0.07202814085707518,
+                "skewness": 1.860746757723373,
+                "standard_error": 0.020580122269299752
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.02388854260183202
+                },
+                "G5": {
+                  "drawdown": 0.009705891191347031,
+                  "limit": 0.018848487012714386
+                },
+                "G7": {
+                  "without_best_days": 0.00572692524526177,
+                  "without_best_month": 0.020871501775598326
+                },
+                "G9": {
+                  "without_best_coin": 0.025013545565715445
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.6904528024950402,
+                "daily_sharpe": 0.036139951424536,
+                "effective_sample": 2244.7989945490062,
+                "kurtosis": 127.9581761160101,
+                "skewness": 1.8493970598685705,
+                "standard_error": 0.02084131843320256
+              },
+              "stressed_return": 0.02388854260183202,
+              "total_return": 0.0299500059501505
+            },
+            "status": "completed"
+          },
+          "927af777-d1dc-4f71-aa16-0596926071ce": {
+            "dsr": 0.00876723279466691,
+            "fills": {
+              "fallback": 0,
+              "stamp": 457
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.4233161027690948,
+                "daily_sharpe": 0.022157377500700164,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.00876723279466691,
+                "effective_sample": 1949.43552911189,
+                "exposures": {
+                  "B": 0.00021712118616068382,
+                  "M_LS": 0.001589789982409406
+                },
+                "kurtosis": 233.06806400622392,
+                "luck_sharpe": 0.07808004950924963,
+                "skewness": -2.3249668655210507,
+                "standard_error": 0.023543367046665774
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.013741610803687002
+                },
+                "G5": {
+                  "drawdown": 0.012390294712898861,
+                  "limit": 0.016309345204427117
+                },
+                "G7": {
+                  "without_best_days": -0.0022193109256914718,
+                  "without_best_month": 0.007409115013292017
+                },
+                "G9": {
+                  "without_best_coin": 0.011090128883076169
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.466393504220444,
+                "daily_sharpe": 0.02441215174496602,
+                "effective_sample": 1941.5297951605523,
+                "kurtosis": 237.58219051228627,
+                "skewness": -2.5114582830385848,
+                "standard_error": 0.02377144933415779
+              },
+              "stressed_return": 0.013741610803687002,
+              "total_return": 0.017505537083847427
+            },
+            "status": "completed"
+          },
+          "93f107de-2de0-4a6f-a57b-b02bd73ed73f": {
+            "dsr": 0.02058147801824052,
+            "fills": {
+              "fallback": 0,
+              "stamp": 794
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.5693521799981422,
+                "daily_sharpe": 0.029801255138991706,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.02058147801824052,
+                "effective_sample": 2311.048400955574,
+                "exposures": {
+                  "B": -0.0010844323387840323,
+                  "M_LS": 0.005065148849476867
+                },
+                "kurtosis": 98.20502329929552,
+                "luck_sharpe": 0.07171169668608392,
+                "skewness": 1.62342649009563,
+                "standard_error": 0.020525369870690365
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.019068019070202002
+                },
+                "G5": {
+                  "drawdown": 0.010935474143810298,
+                  "limit": 0.019888834102894375
+                },
+                "G7": {
+                  "without_best_days": 0.0019308461061307864,
+                  "without_best_month": 0.01816729207372071
+                },
+                "G9": {
+                  "without_best_coin": 0.021217466426584508
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.5714012120135873,
+                "daily_sharpe": 0.02990850637649542,
+                "effective_sample": 2286.125970885562,
+                "kurtosis": 110.53282889102937,
+                "skewness": 1.5566661568771027,
+                "standard_error": 0.020687138283860755
+              },
+              "stressed_return": 0.019068019070202002,
+              "total_return": 0.02615392681101952
+            },
+            "status": "completed"
+          },
+          "a2891584-d76d-49d2-a1ca-9cd38fcd5c72": {
+            "dsr": 0.02343452213308406,
+            "fills": {
+              "fallback": 0,
+              "stamp": 711
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.6140700082371355,
+                "daily_sharpe": 0.03214189324564863,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.02343452213308406,
+                "effective_sample": 1833.0456141749837,
+                "exposures": {
+                  "B": 0.00022399163150516987,
+                  "M_LS": 0.00048427849370457124
+                },
+                "kurtosis": 188.2358835760605,
+                "luck_sharpe": 0.08052076316098196,
+                "skewness": -1.1564549093988463,
+                "standard_error": 0.024341794161130657
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.019435568882387184
+                },
+                "G5": {
+                  "drawdown": 0.008988060526579009,
+                  "limit": 0.017412258753455038
+                },
+                "G7": {
+                  "without_best_days": 0.0043145572283518376,
+                  "without_best_month": 0.015079077766103422
+                },
+                "G9": {
+                  "without_best_coin": 0.019091458709237574
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.6365251708974656,
+                "daily_sharpe": 0.033317250177855764,
+                "effective_sample": 1831.7359471897955,
+                "kurtosis": 192.1522338371755,
+                "skewness": -1.3428806281454841,
+                "standard_error": 0.02448760588280204
+              },
+              "stressed_return": 0.019435568882387184,
+              "total_return": 0.025506866910008842
+            },
+            "status": "completed"
+          },
+          "bb10e256-37ac-4856-a16e-47ed24b1d271": {
+            "dsr": 0.00012568941382014946,
+            "fills": {
+              "fallback": 0,
+              "stamp": 794
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": false,
+              "G4": true,
+              "G5": false,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": false
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": -0.05689473458944985,
+                "daily_sharpe": -0.0029780065153538955,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.00012568941382014946,
+                "effective_sample": 2137.308226116322,
+                "exposures": {
+                  "B": 0.000890098543698217,
+                  "M_LS": 0.00037632203683426384
+                },
+                "kurtosis": 552.5486302275466,
+                "luck_sharpe": 0.0745694499982219,
+                "skewness": -14.314417483070683,
+                "standard_error": 0.02118290377836148
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.00727891249521674
+                },
+                "G5": {
+                  "drawdown": 0.02691614793710114,
+                  "limit": 0.021083783994553226
+                },
+                "G7": {
+                  "without_best_days": -0.020529702964834258,
+                  "without_best_month": -0.007883128901726535
+                },
+                "G9": {
+                  "without_best_coin": -0.0058013358665966845
+                }
+              },
+              "raw": {
+                "annual_sharpe": -0.003577858935325018,
+                "daily_sharpe": -0.00018727369584022667,
+                "effective_sample": 2114.8755769033487,
+                "kurtosis": 588.7414680363557,
+                "skewness": -15.107795703055206,
+                "standard_error": 0.021719317187595948
+              },
+              "stressed_return": -0.00727891249521674,
+              "total_return": -0.00017360338674661698
+            },
+            "status": "completed"
+          },
+          "bf9c3156-1f72-4d53-b577-8b4b2c661c82": {
+            "dsr": 0.05772030417158749,
+            "fills": {
+              "fallback": 0,
+              "stamp": 452
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.8403889129243428,
+                "daily_sharpe": 0.043987966130418506,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.05772030417158749,
+                "effective_sample": 2034.985568054547,
+                "exposures": {
+                  "B": -0.0010877373612764854,
+                  "M_LS": 0.001927379782007586
+                },
+                "kurtosis": 134.52609540123154,
+                "luck_sharpe": 0.07642119979405146,
+                "skewness": 4.574003837432901,
+                "standard_error": 0.020602959721457453
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.024954840122903835
+                },
+                "G5": {
+                  "drawdown": 0.010204648597988005,
+                  "limit": 0.015890233647827583
+                },
+                "G7": {
+                  "without_best_days": 0.006613154837508279,
+                  "without_best_month": 0.020784957014379574
+                },
+                "G9": {
+                  "without_best_coin": 0.023776003420713114
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.7851520267062339,
+                "daily_sharpe": 0.04109673536482332,
+                "effective_sample": 2014.4676307014627,
+                "kurtosis": 149.2910084128983,
+                "skewness": 5.0278359611218475,
+                "standard_error": 0.020618687806638256
+              },
+              "stressed_return": 0.024954840122903835,
+              "total_return": 0.02871246380514815
+            },
+            "status": "completed"
+          },
+          "c9d01b69-798c-4c4c-b10e-fd051f009096": {
+            "dsr": 3.4736477981700844e-05,
+            "fills": {
+              "fallback": 0,
+              "stamp": 452
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": false,
+              "G4": true,
+              "G5": false,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": false
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": -0.1198865474126428,
+                "daily_sharpe": -0.0062751486912523136,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 3.4736477981700844e-05,
+                "effective_sample": 2253.888403871922,
+                "exposures": {
+                  "B": 0.0008869147610547375,
+                  "M_LS": 0.0018780617860205179
+                },
+                "kurtosis": 731.2248744153251,
+                "luck_sharpe": 0.07261532976529307,
+                "skewness": -19.310083549030466,
+                "standard_error": 0.01983127731817268
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.005560248505836716
+                },
+                "G5": {
+                  "drawdown": 0.024104804177287137,
+                  "limit": 0.019561924190813748
+                },
+                "G7": {
+                  "without_best_days": -0.016589303943751993,
+                  "without_best_month": -0.008877617432327602
+                },
+                "G9": {
+                  "without_best_coin": -0.008788080941117837
+                }
+              },
+              "raw": {
+                "annual_sharpe": -0.03967583245242358,
+                "daily_sharpe": -0.002076727985427965,
+                "effective_sample": 2226.0293367522913,
+                "kurtosis": 776.1509413838729,
+                "skewness": -20.211425394231878,
+                "standard_error": 0.020759180910304525
+              },
+              "stressed_return": -0.005560248505836716,
+              "total_return": -0.001786175140764559
+            },
+            "status": "completed"
+          },
+          "d9117057-8afa-4cb8-9b4f-340fed7401d9": {
+            "dsr": 0.00021990857146546183,
+            "fills": {
+              "fallback": 0,
+              "stamp": 706
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": false,
+              "G4": true,
+              "G5": false,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": false
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": -0.01764585226015606,
+                "daily_sharpe": -0.0009236261207458274,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.00021990857146546183,
+                "effective_sample": 2190.4411887900756,
+                "exposures": {
+                  "B": 0.0008929105688114643,
+                  "M_LS": 0.00022401847100757158
+                },
+                "kurtosis": 604.3474704699532,
+                "luck_sharpe": 0.07365949208494688,
+                "skewness": -15.552065529852998,
+                "standard_error": 0.02121875602044079
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.004435564751984312
+                },
+                "G5": {
+                  "drawdown": 0.02385869718064249,
+                  "limit": 0.020593301599245196
+                },
+                "G7": {
+                  "without_best_days": -0.016966009827277254,
+                  "without_best_month": -0.005073259224525145
+                },
+                "G9": {
+                  "without_best_coin": -0.0040849039202588795
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.0347478563891681,
+                "daily_sharpe": 0.0018187859292819787,
+                "effective_sample": 2169.11712400023,
+                "kurtosis": 643.6145085002836,
+                "skewness": -16.399672829100194,
+                "standard_error": 0.02179981964918167
+              },
+              "stressed_return": -0.004435564751984312,
+              "total_return": 0.0016467983361684625
+            },
+            "status": "completed"
+          }
+        },
+        "frozen": {
+          "diagnostics": {
+            "by_entry_year": {
+              "2020": {
+                "fees": 0.0009210936435957687,
+                "funding": 0.0,
+                "gross_bp_of_stake": 132.09867910915898,
+                "net_bp_of_stake": 122.16472844871355,
+                "price": 0.012248425406351654,
+                "stake": 0.9272178562989445,
+                "trades": 33
+              },
+              "2021": {
+                "fees": 0.0016464577750932026,
+                "funding": 0.0,
+                "gross_bp_of_stake": 21.585467303408137,
+                "net_bp_of_stake": 11.595405742911781,
+                "price": 0.0035574916386151524,
+                "stake": 1.6480957250591737,
+                "trades": 154
+              },
+              "2022": {
+                "fees": 0.0012923296681875039,
+                "funding": -0.00017215896583671388,
+                "gross_bp_of_stake": 26.40578136163596,
+                "net_bp_of_stake": 16.41964940850412,
+                "price": 0.003589395471970857,
+                "stake": 1.2941243659234893,
+                "trades": 160
+              },
+              "2023": {
+                "fees": 0.001323745700768071,
+                "funding": -0.000208872281306889,
+                "gross_bp_of_stake": 13.436486314334156,
+                "net_bp_of_stake": 3.443992909397658,
+                "price": 0.0019888575433679046,
+                "stake": 1.3247401295397536,
+                "trades": 172
+              },
+              "2024": {
+                "fees": 0.0004678294694168927,
+                "funding": 0.0,
+                "gross_bp_of_stake": 36.289874707681946,
+                "net_bp_of_stake": 26.30801964503579,
+                "price": 0.001700833434582017,
+                "stake": 0.46867988613418377,
+                "trades": 93
+              },
+              "2025": {
+                "fees": 0.00041000709125706136,
+                "funding": -0.0010855833763256024,
+                "gross_bp_of_stake": 319.1087082669736,
+                "net_bp_of_stake": 309.2768944576133,
+                "price": 0.01439308042705064,
+                "stake": 0.41702080532354774,
+                "trades": 85
+              }
+            },
+            "fees": 0.0060614633483185,
+            "funding": -0.0014666146234692053,
+            "price": 0.037478083921938195,
+            "trades": 697
+          },
+          "dsr": 0.041872433895222785,
+          "fills": {
+            "fallback": 0,
+            "stamp": 706
+          },
+          "flags": [
+            "delisting_fallback:GALUSDT",
+            "delisting_fallback:XEMUSDT"
+          ],
+          "gates": {
+            "G1": false,
+            "G2": true,
+            "G3": false,
+            "G4": true,
+            "G5": true,
+            "G6": true,
+            "G7": true,
+            "G8": true,
+            "G9": true
+          },
+          "stats": {
+            "alpha": {
+              "annual_sharpe": 0.6961416960338105,
+              "daily_sharpe": 0.03643772172166213,
+              "dropped_factors": [
+                "M_LO"
+              ],
+              "dsr": 0.041872433895222785,
+              "effective_sample": 2290.786560999166,
+              "exposures": {
+                "B": -0.0010364594592282498,
+                "M_LS": 0.004433336585259942
+              },
+              "kurtosis": 114.34078076537065,
+              "luck_sharpe": 0.07202814085707518,
+              "skewness": 1.860746757723373,
+              "standard_error": 0.020580122269299752
+            },
+            "numbers": {
+              "G2": {
+                "stressed_return": 0.02388854260183202
+              },
+              "G5": {
+                "drawdown": 0.009705891191347031,
+                "limit": 0.018848487012714386
+              },
+              "G7": {
+                "without_best_days": 0.00572692524526177,
+                "without_best_month": 0.020871501775598326
+              },
+              "G9": {
+                "without_best_coin": 0.025013545565715445
+              }
+            },
+            "raw": {
+              "annual_sharpe": 0.6904528024950402,
+              "daily_sharpe": 0.036139951424536,
+              "effective_sample": 2244.7989945490062,
+              "kurtosis": 127.9581761160101,
+              "skewness": 1.8493970598685705,
+              "standard_error": 0.02084131843320256
+            },
+            "stressed_return": 0.02388854260183202,
+            "total_return": 0.0299500059501505
+          },
+          "status": "completed"
+        }
+      }
+    },
+    "sniper": {
+      "holdout": {
+        "archive_files": {
+          "fallback_days": 0,
+          "read": 676
+        },
+        "code_version": "0a4ba10dc10c6d0a8ca34a4e87df69c5c374ae13f5422b8320c89168ab6852af",
+        "commit": "60532464672ba55ca866a631fc0f5a705bfc193c",
+        "data": "holdout",
+        "data_code_override": "live-timing-replay",
+        "data_code_sha256": "2b9ae002e4b00c6814b45bbdf821c42781ae34325c30d64dd3ea6878d5b689f7",
+        "diagnostics": {
+          "by_coin": {
+            "0GUSDT": 0.003806181792104287,
+            "1000BONKUSDT": 0.00040725534367910506,
+            "1000CATUSDT": -0.0003582298245270519,
+            "1000FLOKIUSDT": 1.7169938539167154e-05,
+            "1000LUNCUSDT": -7.576199520225972e-05,
+            "1000PEPEUSDT": 0.00014472399306036772,
+            "1000XECUSDT": 8.15531684243695e-06,
+            "2ZUSDT": -0.0009353950940313227,
+            "42USDT": 2.0950001378887633e-05,
+            "4USDT": 0.0013321424675527568,
+            "ACEUSDT": 0.0026713214398031804,
+            "AEROUSDT": 0.0004728510111319455,
+            "AI16ZUSDT": 0.00017844208495195387,
+            "AIAUSDT": 0.0013581385920079494,
+            "AIAUSDT-20260120": -0.0010213560062522545,
+            "AIGENSYNUSDT": -0.0008044755330611078,
+            "AIOTUSDT": 0.002208924070390731,
+            "AIXBTUSDT": -3.9706415495468776e-05,
+            "AKEUSDT": 0.0032906633881401542,
+            "ALCHUSDT": -2.823288417953012e-05,
+            "ALGOUSDT": 0.00015899432486484109,
+            "ALICEUSDT": 0.0004692791992193394,
+            "ALLOUSDT": -4.1159277583912524e-05,
+            "ANIMEUSDT": 1.7136777480159605e-05,
+            "APEUSDT": -0.00012787587317523592,
+            "API3USDT": 0.001374669706566499,
+            "APRUSDT": -0.00021678714736882363,
+            "APTUSDT": 0.00036769306332272943,
+            "ARCUSDT": 0.0011880228628792626,
+            "ARIAUSDT": 0.00406562082242161,
+            "ARKMUSDT": 1.0922726672109775e-05,
+            "ARUSDT": 5.746124611158613e-05,
+            "ATHUSDT": 8.603392631785078e-06,
+            "ATOMUSDT": -3.564472408476732e-05,
+            "ATUSDT": 0.00027394308824712664,
+            "AUCTIONUSDT": -3.5874361928053976e-05,
+            "AVNTUSDT": 0.0009737684443420813,
+            "AWEUSDT": 5.8736715480259465e-05,
+            "AXLUSDT": 8.183973862800061e-05,
+            "AXSUSDT": 0.0016858586050057388,
+            "B2USDT": 0.0003128663694209476,
+            "BAKEUSDT": 0.000382267853854983,
+            "BANKUSDT": -0.001336108607960208,
+            "BARDUSDT": 6.634296085662012e-05,
+            "BASUSDT": -0.00012178193588252624,
+            "BATUSDT": 0.00017497090787070487,
+            "BCHUSDT": -0.00035861848995954765,
+            "BEATUSDT": -0.0012618342997284615,
+            "BELUSDT": -0.00021510645533406975,
+            "BERAUSDT": -0.0003538331474875631,
+            "BICOUSDT": -0.0007386494092628407,
+            "BIOUSDT": 0.001937944381170228,
+            "BLESSUSDT": -2.4063711519630733e-05,
+            "BMTUSDT": 0.00033019393584154857,
+            "BOBUSDT": 0.00026200965072229853,
+            "BREVUSDT": -0.00012367083350243904,
+            "BROCCOLI714USDT": -0.0003300377113249337,
+            "BRUSDT": 0.0003257771106452663,
+            "BSBUSDT": -0.001304824112017648,
+            "BTRUSDT": 0.0003329637895258794,
+            "BTWUSDT": -0.0016100075633192672,
+            "BULLAUSDT": -0.00011076753995949715,
+            "C98USDT": 9.901068288208553e-05,
+            "CAKEUSDT": 2.8411729027222165e-05,
+            "CAPUSDT": 0.0009152905912919781,
+            "CELOUSDT": 4.074353086717269e-05,
+            "CFGUSDT": -0.0001609956034034059,
+            "CLOUSDT": -0.004895845613035681,
+            "COLLECTUSDT": 0.0007568420126913638,
+            "COMPUSDT": 0.00036177138450674875,
+            "COTIUSDT": -0.00015884491993138996,
+            "CUSDT": 0.0004557184753994229,
+            "CYSUSDT": 0.00042618761584928717,
+            "DAMUSDT": 6.410926940963942e-05,
+            "DASHUSDT": 0.0013078743923053855,
+            "DEGOUSDT": 0.0007001232018794034,
+            "DENTUSDT": -0.00010080739073985303,
+            "DEXEUSDT": 0.0008145145256951487,
+            "DODOXUSDT": -0.0002115839061028921,
+            "DOLOUSDT": 0.0002919980356303958,
+            "DOTUSDT": 0.0002659783540031895,
+            "DUSDT": -0.002381871518614938,
+            "DUSKUSDT": -0.00040940560584758526,
+            "DYMUSDT": 0.0006164984294840712,
+            "EDENUSDT": -0.0006562403064747014,
+            "EDUUSDT": -0.00017433929855272258,
+            "EIGENUSDT": 6.21930836829221e-05,
+            "ENJUSDT": -0.0006250481658014769,
+            "ENSOUSDT": 0.0005026812176335785,
+            "EPICUSDT": 0.00038704729845818445,
+            "ESPORTSUSDT": -0.00932291517932962,
+            "ESPUSDT": -3.663327402830172e-05,
+            "ETCUSDT": 0.00027201691812903545,
+            "ETHFIUSDT": -8.982512922568628e-05,
+            "EULUSDT": -2.537779397575535e-05,
+            "EVAAUSDT": 0.0005151647229371869,
+            "FARTCOINUSDT": -0.0003223358748698496,
+            "FETUSDT": 0.00012764891209240725,
+            "FHEUSDT": -0.00017086733537053348,
+            "FIDAUSDT": 1.702496958239574e-05,
+            "FILUSDT": 0.00046024998063123315,
+            "FLOCKUSDT": -0.00010283853671010944,
+            "FLOWUSDT": -0.0006833213483803662,
+            "FOGOUSDT": 6.466090485633845e-05,
+            "FOLKSUSDT": 0.0023919512516925746,
+            "FORMUSDT": 0.0003872629570070763,
+            "FRAXUSDT": 0.00013356385038416343,
+            "FUSDT": -0.0002844639934771641,
+            "GIGGLEUSDT": -0.00012495395234628183,
+            "GLMUSDT": 0.00012575611147579163,
+            "GPSUSDT": -0.002284884411020731,
+            "GUAUSDT": -0.005578435198767488,
+            "GWEIUSDT": 0.005719623386085393,
+            "HANAUSDT": -3.4666614319731176e-05,
+            "HEIUSDT": 0.0006198325187259427,
+            "HEMIUSDT": -0.000128905929026506,
+            "HIFIUSDT": -9.178569337469044e-05,
+            "HIGHUSDT": -1.4571694051821433e-05,
+            "HOLOUSDT": 7.074101903372469e-06,
+            "HOMEUSDT": -0.00027349845061484546,
+            "HUMAUSDT": -0.0002743364408987473,
+            "HUSDT": -0.005012827400359052,
+            "HYPERUSDT": -8.791199641764935e-05,
+            "ICNTUSDT": 0.0008324917388591302,
+            "ICPUSDT": 0.000548265233573794,
+            "IDUSDT": 0.002149169931326514,
+            "IMXUSDT": 0.00013435239930070127,
+            "INJUSDT": -3.74005710408821e-05,
+            "INUSDT": -0.00015566194082386226,
+            "IOSTUSDT": 5.248495566621714e-05,
+            "IOUSDT": 3.0871871052021015e-05,
+            "IPUSDT": -0.00020951113635387332,
+            "IRYSUSDT": -3.93559796849191e-05,
+            "JELLYJELLYUSDT": -0.0003883263287704134,
+            "JTOUSDT": 0.0005716381421393966,
+            "JUPUSDT": -0.00012935000075930123,
+            "KAITOUSDT": 0.00037386964522993587,
+            "KATUSDT": 0.0027078128777705914,
+            "KAVAUSDT": 0.0014872891929149296,
+            "KDAUSDT": 0.0007907480073665863,
+            "KERNELUSDT": -0.0011923925277933394,
+            "KITEUSDT": 0.0005803359023252058,
+            "KMNOUSDT": 0.000170320716664878,
+            "LABUSDT": -0.004528577997283576,
+            "LAUSDT": -0.00017418469789804607,
+            "LIGHTUSDT": 0.00572023878875656,
+            "LINEAUSDT": 2.894399144039007e-05,
+            "LPTUSDT": 0.0003238383845873217,
+            "LSKUSDT": -0.00035044704157824745,
+            "LUNA2USDT": -0.00040290815803607695,
+            "LYNUSDT": -0.0035051849174259466,
+            "MAGICUSDT": 0.0005223388924207751,
+            "MAGMAUSDT": -0.00032919101760823876,
+            "MAVUSDT": 0.00010097934851824956,
+            "MERLUSDT": 0.001074384970638527,
+            "METUSDT": -0.00011160088539278788,
+            "MINAUSDT": 1.824426917511575e-05,
+            "MIRAUSDT": -0.0002737550694163715,
+            "MITOUSDT": 0.00010525263493430098,
+            "MMTUSDT": -0.00019061207081205787,
+            "MONUSDT": -0.0001918553254974519,
+            "MOODENGUSDT": 0.0010239494151563467,
+            "MOVRUSDT": 6.371546611322229e-07,
+            "MUSDT": 0.00025038754632027155,
+            "MYXUSDT": 0.0024365783542366036,
+            "NAORISUSDT": 0.0026791259407754125,
+            "NIGHTUSDT": 0.0003966564955325071,
+            "NMRUSDT": 0.0002463971433477544,
+            "NOMUSDT": -0.0004902960215198426,
+            "OMUSDT": 0.0009383418196682201,
+            "ONDOUSDT": 0.00018292392693533988,
+            "ONGUSDT": 0.0006022265863656492,
+            "ONTUSDT": -0.0007238647120849004,
+            "ONUSDT": 0.0009756296570288936,
+            "OPENUSDT": 0.0007982423103235757,
+            "OPGUSDT": 0.00022428070582458572,
+            "OPUSDT": 0.0003397418305958414,
+            "ORCAUSDT": 0.0003299636610209719,
+            "PENGUUSDT": 0.0002271678334640738,
+            "PHAUSDT": 4.447544783418595e-05,
+            "PIEVERSEUSDT": 0.0001512717069693381,
+            "PIPPINUSDT": 0.000428142263362513,
+            "PIXELUSDT": 0.0012470174016711887,
+            "PLAYUSDT": 6.812979852844635e-05,
+            "PLUMEUSDT": 0.00039968530922393345,
+            "PORT3USDT": -0.0001280742147250538,
+            "PORTALUSDT": -0.0008318243253878515,
+            "POWERUSDT": -0.0006045972164671446,
+            "PRLUSDT": 4.656063538139682e-06,
+            "PROMUSDT": 0.00010311271757485564,
+            "PROVEUSDT": 0.000286485043079544,
+            "PTBUSDT": 0.0012971932499560865,
+            "PUMPBTCUSDT": 0.000689172551823295,
+            "PYTHUSDT": 0.0003626185956567485,
+            "QUSDT": 0.00013523063471430452,
+            "RECALLUSDT": 0.0005951227856161902,
+            "REDUSDT": 5.770668005286796e-05,
+            "RESOLVUSDT": 0.0012332694006358333,
+            "REUSDT": 8.199552318143862e-05,
+            "REZUSDT": 7.681252170959966e-05,
+            "RIFUSDT": 0.0014592849747188967,
+            "RIVERUSDT": -0.0020944858896716234,
+            "RLSUSDT": -6.291406545760822e-05,
+            "ROBOUSDT": -7.319443142297734e-06,
+            "ROSEUSDT": -0.0003794961076613038,
+            "RVVUSDT": 0.00010886869367620918,
+            "SAGAUSDT": 0.0006582125014025008,
+            "SAHARAUSDT": 0.0012617481427536863,
+            "SAPIENUSDT": 0.0011837560200349383,
+            "SEIUSDT": 0.00014647143415812177,
+            "SENTUSDT": -5.416532324539634e-05,
+            "SIGNUSDT": -0.0009662514719462062,
+            "SIRENUSDT": -0.003329757234369504,
+            "SKLUSDT": 0.00019379255340455038,
+            "SKRUSDT": -0.0008742774689812848,
+            "SKYAIUSDT": 0.003690130713498854,
+            "SLXUSDT": -0.00026058275358323995,
+            "SNXUSDT": -3.097083617987245e-05,
+            "SOLUSDT": -2.5086298346890477e-05,
+            "SOMIUSDT": -0.00017348097302804307,
+            "SOONUSDT": -6.0945991604350125e-05,
+            "SOPHUSDT": -6.595845615482516e-05,
+            "SPACEUSDT": -4.9700494677688096e-05,
+            "SPKUSDT": -0.0007707028261809929,
+            "SPXUSDT": -0.00017803890375737706,
+            "SQDUSDT": 4.392772053599017e-05,
+            "STABLEUSDT": 0.0026809007328810783,
+            "STBLUSDT": -0.00010817023873083713,
+            "STGUSDT": 0.000543600679786172,
+            "STOUSDT": -0.0005810615429392041,
+            "SWARMSUSDT": 0.0005624682870779965,
+            "SYNUSDT": 0.0004065995566018364,
+            "SYRUPUSDT": 0.00019279077468849565,
+            "TAKEUSDT": 0.0005490383628901674,
+            "TAOUSDT": -0.000892325191604239,
+            "TAUSDT": -0.00018686895762553437,
+            "THEUSDT": 0.00024590971489187513,
+            "TIAUSDT": 0.00035106349860247087,
+            "TLMUSDT": 0.0016804028085418898,
+            "TONUSDT": 0.00028664476812073744,
+            "TOSHIUSDT": 0.0002174984659113995,
+            "TRADOORUSDT": 0.0019797898130962384,
+            "TREEUSDT": -0.0003494032534515191,
+            "TRUMPUSDT": 0.0005269934996098577,
+            "TRUTHUSDT": 0.0011143502151799445,
+            "TRXUSDT": 1.633846899531853e-05,
+            "TURBOUSDT": 0.001932998980204995,
+            "TURTLEUSDT": 7.667526430607957e-06,
+            "TUTUSDT": -0.003034848322404951,
+            "UAIUSDT": 0.0002515989447757941,
+            "UBUSDT": 0.0020741952289691245,
+            "USELESSUSDT": 3.964594378389707e-05,
+            "USUSDT": -0.006008351013695556,
+            "VANRYUSDT": -0.0005842336943748023,
+            "VELVETUSDT": -0.0007715452018920247,
+            "VETUSDT": 0.00020965216817331062,
+            "VFYUSDT": 4.219579588086722e-05,
+            "VINEUSDT": 0.00011738090485717541,
+            "VVVUSDT": -0.0005320091948928824,
+            "WALUSDT": 0.0003356965128700346,
+            "WETUSDT": 0.00013862554857000796,
+            "WIFUSDT": 2.3277892881799145e-05,
+            "WLDUSDT": 2.5453249984890754e-05,
+            "WLFIUSDT": -1.2154443740286234e-06,
+            "XAIUSDT": 0.00011435526824206777,
+            "XANUSDT": 0.0001887159342957103,
+            "XMRUSDT": 0.0005800210467865113,
+            "XPINUSDT": -0.0003814283010999419,
+            "XPLUSDT": -0.00014165259473716916,
+            "XRPUSDT": -1.7403762542319987e-05,
+            "XTZUSDT": 0.00012995978043280738,
+            "YGGUSDT": 0.0001225174414395347,
+            "ZAMAUSDT": -0.0002473210264312013,
+            "ZBTUSDT": -0.00046392422270226516,
+            "ZECUSDT": -3.4652037266560016e-05,
+            "ZEREBROUSDT": -7.698577344244149e-06,
+            "ZILUSDT": 3.868979729018465e-05,
+            "ZKCUSDT": 0.0005820488378412448,
+            "ZKPUSDT": 0.00043668439771404487,
+            "ZKUSDT": -0.00035549385796161974,
+            "ZORAUSDT": 0.0022648897643137568
+          },
+          "by_entry_year": {
+            "2025": {
+              "fees": 0.009311865511754891,
+              "funding": 0.03049385557392783,
+              "gross_bp_of_stake": 49.12329344972558,
+              "net_bp_of_stake": 39.120634920614336,
+              "price": 0.015236936971577408,
+              "stake": 9.309390583167568,
+              "trades": 1775
+            },
+            "2026": {
+              "fees": 0.02810112550790604,
+              "funding": 0.09567230883799914,
+              "gross_bp_of_stake": 8.19228358518854,
+              "net_bp_of_stake": -1.796084297957246,
+              "price": -0.072624260156072,
+              "stake": 28.133851132299043,
+              "trades": 3203
+            }
+          },
+          "by_interval": {
+            "4h": 0.02520498174901565,
+            "8h": 0.006160868458755727
+          },
+          "by_leg": {
+            "long": 0.027773872459760558,
+            "short": 0.003591977748010825
+          },
+          "by_month": {
+            "2025-10": 0.015210362208324625,
+            "2025-11": 0.0021981777327303663,
+            "2025-12": 0.019065714392922886,
+            "2026-01": -0.001709838578407355,
+            "2026-02": -0.00028664094568703395,
+            "2026-03": 0.0014934223694540085,
+            "2026-04": 0.01221297364396504,
+            "2026-05": -0.003413662605347221,
+            "2026-06": -0.006444772647347155,
+            "2026-07": -0.00779642786874155,
+            "2026-08": -0.004518199720381879,
+            "2026-09": 0.005354742226286247
+          },
+          "fees": 0.03741299101966091,
+          "funding": 0.12616616441192674,
+          "price": -0.05738732318449464,
+          "trades": 4978
+        },
+        "fills": {
+          "fallback": 0,
+          "stamp": 4976
+        },
+        "flags": {},
+        "gates": {
+          "G2": false,
+          "G5": true,
+          "G7": true,
+          "G9": true
+        },
+        "numbers": {
+          "G2": {
+            "stressed_return": -0.006047140811889416
+          },
+          "G5": {
+            "drawdown": 0.02254567650968563,
+            "limit": 0.05603336485272918
+          },
+          "G7": {
+            "without_best_days": 0.010866905415367376,
+            "without_best_month": 0.012300135814848621
+          },
+          "G9": {
+            "without_best_coin": 0.025645611419014988
+          }
+        },
+        "passed": false,
+        "preflight": {
+          "admitted": true,
+          "checked_by_the_build": [
+            "funding"
+          ],
+          "fallback_requires_preflight": false,
+          "holdout_end": "2026-10-01T00:00:00+00:00",
+          "holdout_start": "2025-10-01T00:00:00+00:00",
+          "recorded_unknowns": {
+            "premium_index": {
+              "declared": 16,
+              "partial_hour": 4,
+              "tolerated": 16000
+            }
+          },
+          "requested_venue": "binance",
+          "required_inputs": [
+            "klines",
+            "mark_prices",
+            "premium_index"
+          ],
+          "selected_venue": "binance"
+        },
+        "receipts_sha256": "0218e487eb9468191bf93584ff0e0fbe834bb16b233ee50b65f70773cfa5ea98",
+        "replays": "8f04206a-79e5-428d-9510-f2738944d153",
+        "returns_sha256": "af5f8d462ea8c64f54922db39b73ccb630cd4715b6d5de84b831fd4493f56e88",
+        "set": "sniper"
+      },
+      "outcome": "dead",
+      "search": {
+        "batch": {
+          "445b8973-9bcd-41ab-9e5a-956538a5d0e8": {
+            "dsr": 0.020460739668470493,
+            "fills": {
+              "fallback": 0,
+              "stamp": 8265
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.4833522610809478,
+                "daily_sharpe": 0.02529981364878388,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.020460739668470493,
+                "effective_sample": 3194.6682868530042,
+                "exposures": {
+                  "B": -0.0006779447763536153,
+                  "M_LS": -0.0026772651846217236
+                },
+                "kurtosis": 109.81573204377746,
+                "luck_sharpe": 0.06099323006474778,
+                "skewness": 1.7330056778541743,
+                "standard_error": 0.0174597588025501
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.0016362685648837506
+                },
+                "G5": {
+                  "drawdown": 0.08596478658700563,
+                  "limit": 0.09021173045948763
+                },
+                "G7": {
+                  "without_best_days": -0.022983116607514585,
+                  "without_best_month": 0.06369441201879987
+                },
+                "G9": {
+                  "without_best_coin": 0.08809698761244865
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.46602521303976335,
+                "daily_sharpe": 0.024392874503521296,
+                "effective_sample": 3177.680995287133,
+                "kurtosis": 110.33271400304831,
+                "skewness": 1.7739178554749093,
+                "standard_error": 0.01750120577850524
+              },
+              "stressed_return": -0.0016362685648837506,
+              "total_return": 0.09675175441396605
+            },
+            "status": "completed"
+          },
+          "73b27596-2f9c-493b-8eb5-c364f5a54d71": {
+            "dsr": 0.38912398647427116,
+            "fills": {
+              "fallback": 0,
+              "stamp": 2068
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.2561555749551667,
+                "daily_sharpe": 0.06575018784265986,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.38912398647427116,
+                "effective_sample": 2487.082562402895,
+                "exposures": {
+                  "B": -0.0003560526700213197,
+                  "M_LS": -0.009012873591869221
+                },
+                "kurtosis": 393.5068562221703,
+                "luck_sharpe": 0.06912727180463188,
+                "skewness": 16.22307411412059,
+                "standard_error": 0.011992359752728917
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.11595896805780449
+                },
+                "G5": {
+                  "drawdown": 0.01201562262114532,
+                  "limit": 0.049680688653259586
+                },
+                "G7": {
+                  "without_best_days": 0.04848199092907801,
+                  "without_best_month": 0.10712851446742983
+                },
+                "G9": {
+                  "without_best_coin": 0.12577410622830376
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.1895152384500074,
+                "daily_sharpe": 0.062262073209033625,
+                "effective_sample": 2448.1070782179854,
+                "kurtosis": 397.5015208421962,
+                "skewness": 16.305123872579404,
+                "standard_error": 0.012280921858296013
+              },
+              "stressed_return": 0.11595896805780449,
+              "total_return": 0.1360016066196829
+            },
+            "status": "completed"
+          },
+          "8f04206a-79e5-428d-9510-f2738944d153": {
+            "dsr": 0.002884349981569124,
+            "fills": {
+              "fallback": 0,
+              "stamp": 14635
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": true,
+              "G4": true,
+              "G5": false,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.2255442642166535,
+                "daily_sharpe": 0.011805526349400436,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.002884349981569124,
+                "effective_sample": 3201.4621037746338,
+                "exposures": {
+                  "B": -0.002759500652519,
+                  "M_LS": -0.0018256482432771797
+                },
+                "kurtosis": 73.52146096500033,
+                "luck_sharpe": 0.06092847888298586,
+                "skewness": -0.9168674096620657,
+                "standard_error": 0.017794000264254324
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.12365109374278278
+                },
+                "G5": {
+                  "drawdown": 0.17062218903319484,
+                  "limit": 0.12133501590772187
+                },
+                "G7": {
+                  "without_best_days": -0.07135200231851078,
+                  "without_best_month": 0.025336402595374088
+                },
+                "G9": {
+                  "without_best_coin": 0.0434766186037886
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.19507402912173052,
+                "daily_sharpe": 0.010210641351837378,
+                "effective_sample": 3142.89405139558,
+                "kurtosis": 74.2156414927948,
+                "skewness": -0.8694050162686355,
+                "standard_error": 0.0179363360857305
+              },
+              "stressed_return": -0.12365109374278278,
+              "total_return": 0.054471837694251186
+            },
+            "status": "completed"
+          },
+          "94439065-09ce-4843-97ba-abd8ea3985b5": {
+            "dsr": 0.3526396328560403,
+            "fills": {
+              "fallback": 0,
+              "stamp": 2953
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.1414814094305263,
+                "daily_sharpe": 0.05974786768879319,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.3526396328560403,
+                "effective_sample": 2843.4592006906205,
+                "exposures": {
+                  "B": -0.00043269730009664757,
+                  "M_LS": -0.008157063757478699
+                },
+                "kurtosis": 295.8130528995463,
+                "luck_sharpe": 0.06465037047693148,
+                "skewness": 13.146762682510925,
+                "standard_error": 0.012962598171927594
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.1075306218926779
+                },
+                "G5": {
+                  "drawdown": 0.02373942018083361,
+                  "limit": 0.05532509693335499
+                },
+                "G7": {
+                  "without_best_days": 0.04037464885828795,
+                  "without_best_month": 0.11008286463660509
+                },
+                "G9": {
+                  "without_best_coin": 0.1278963326450142
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.08617312806395,
+                "daily_sharpe": 0.056852899930331526,
+                "effective_sample": 2814.415222147345,
+                "kurtosis": 298.72132277964096,
+                "skewness": 13.215022838090732,
+                "standard_error": 0.013187281013973755
+              },
+              "stressed_return": 0.1075306218926779,
+              "total_return": 0.13829537594821056
+            },
+            "status": "completed"
+          },
+          "f64cff5c-5751-4b77-b0d5-f043e3e2c601": {
+            "dsr": 0.0006021672442258319,
+            "fills": {
+              "fallback": 0,
+              "stamp": 18185
+            },
+            "gates": {
+              "G1": false,
+              "G2": false,
+              "G3": true,
+              "G4": true,
+              "G5": false,
+              "G6": true,
+              "G7": false,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 0.07176424368116864,
+                "daily_sharpe": 0.0037563121929317248,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.0006021672442258319,
+                "effective_sample": 2958.098104413029,
+                "exposures": {
+                  "B": -0.0028605854463013454,
+                  "M_LS": 0.0010765009658369339
+                },
+                "kurtosis": 62.01210550860211,
+                "luck_sharpe": 0.06338525355586457,
+                "skewness": -0.7199195120018431,
+                "standard_error": 0.018416205939709277
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": -0.20635520783841305
+                },
+                "G5": {
+                  "drawdown": 0.20910028114829504,
+                  "limit": 0.1336690248676405
+                },
+                "G7": {
+                  "without_best_days": -0.11984412183255855,
+                  "without_best_month": -0.015056398784825523
+                },
+                "G9": {
+                  "without_best_coin": 0.004764117436092421
+                }
+              },
+              "raw": {
+                "annual_sharpe": 0.04979766269079393,
+                "daily_sharpe": 0.0026065287941439697,
+                "effective_sample": 2910.3047412072347,
+                "kurtosis": 62.54643133257815,
+                "skewness": -0.6927313951452405,
+                "standard_error": 0.018557513413920215
+              },
+              "stressed_return": -0.20635520783841305,
+              "total_return": 0.015318849891932985
+            },
+            "status": "completed"
+          }
+        },
+        "frozen": {
+          "diagnostics": {
+            "by_entry_year": {
+              "2020": {
+                "fees": 0.044436641589547216,
+                "funding": 0.08889489145797366,
+                "gross_bp_of_stake": 32.20381797147906,
+                "net_bp_of_stake": 22.20076479755974,
+                "price": 0.054164381759199444,
+                "stake": 44.42307845109294,
+                "trades": 1135
+              },
+              "2021": {
+                "fees": 0.10016763135353393,
+                "funding": 0.22300465736542477,
+                "gross_bp_of_stake": -0.13663730037022898,
+                "net_bp_of_stake": -10.153433140679354,
+                "price": -0.2243710259079032,
+                "stake": 99.99967349882883,
+                "trades": 8247
+              },
+              "2022": {
+                "fees": 0.012398644171496756,
+                "funding": 0.0382931037228225,
+                "gross_bp_of_stake": 34.26337320363475,
+                "net_bp_of_stake": 24.267509353960694,
+                "price": 0.0042064119624492975,
+                "stake": 12.40377455911531,
+                "trades": 1559
+              },
+              "2023": {
+                "fees": 0.008015339263400744,
+                "funding": 0.033380044310856914,
+                "gross_bp_of_stake": 21.859264035634393,
+                "net_bp_of_stake": 11.867405236902037,
+                "price": -0.01584482680797421,
+                "stake": 8.021870029245841,
+                "trades": 1071
+              },
+              "2024": {
+                "fees": 0.005754810644577858,
+                "funding": 0.021356497902638816,
+                "gross_bp_of_stake": 20.945335367403004,
+                "net_bp_of_stake": 10.955569261623536,
+                "price": -0.009290505801297337,
+                "stake": 5.760706090254182,
+                "trades": 1164
+              },
+              "2025": {
+                "fees": 0.007349864414477026,
+                "funding": 0.03765554381035585,
+                "gross_bp_of_stake": 25.503997552726357,
+                "net_bp_of_stake": 15.53380785444586,
+                "price": -0.018854404643262445,
+                "stake": 7.371840092214713,
+                "trades": 1467
+              }
+            },
+            "fees": 0.1781229314370333,
+            "funding": 0.44258473857006925,
+            "price": -0.20998996943878712,
+            "trades": 14643
+          },
+          "dsr": 0.002884349981569124,
+          "fills": {
+            "fallback": 0,
+            "stamp": 14635
+          },
+          "flags": [
+            "delisting_fallback:LUNAUSDT",
+            "delisting_fallback:FTTUSDT"
+          ],
+          "gates": {
+            "G1": false,
+            "G2": false,
+            "G3": true,
+            "G4": true,
+            "G5": false,
+            "G6": true,
+            "G7": false,
+            "G8": true,
+            "G9": true
+          },
+          "stats": {
+            "alpha": {
+              "annual_sharpe": 0.2255442642166535,
+              "daily_sharpe": 0.011805526349400436,
+              "dropped_factors": [
+                "M_LO"
+              ],
+              "dsr": 0.002884349981569124,
+              "effective_sample": 3201.4621037746338,
+              "exposures": {
+                "B": -0.002759500652519,
+                "M_LS": -0.0018256482432771797
+              },
+              "kurtosis": 73.52146096500033,
+              "luck_sharpe": 0.06092847888298586,
+              "skewness": -0.9168674096620657,
+              "standard_error": 0.017794000264254324
+            },
+            "numbers": {
+              "G2": {
+                "stressed_return": -0.12365109374278278
+              },
+              "G5": {
+                "drawdown": 0.17062218903319484,
+                "limit": 0.12133501590772187
+              },
+              "G7": {
+                "without_best_days": -0.07135200231851078,
+                "without_best_month": 0.025336402595374088
+              },
+              "G9": {
+                "without_best_coin": 0.0434766186037886
+              }
+            },
+            "raw": {
+              "annual_sharpe": 0.19507402912173052,
+              "daily_sharpe": 0.010210641351837378,
+              "effective_sample": 3142.89405139558,
+              "kurtosis": 74.2156414927948,
+              "skewness": -0.8694050162686355,
+              "standard_error": 0.0179363360857305
+            },
+            "stressed_return": -0.12365109374278278,
+            "total_return": 0.054471837694251186
+          },
+          "status": "completed"
+        }
+      }
+    },
+    "spark": {
+      "holdout": {
+        "archive_files": {
+          "fallback_days": 0,
+          "read": 2019
+        },
+        "code_version": "0a4ba10dc10c6d0a8ca34a4e87df69c5c374ae13f5422b8320c89168ab6852af",
+        "commit": "60532464672ba55ca866a631fc0f5a705bfc193c",
+        "data": "holdout",
+        "data_code_override": "live-timing-replay",
+        "data_code_sha256": "2b9ae002e4b00c6814b45bbdf821c42781ae34325c30d64dd3ea6878d5b689f7",
+        "diagnostics": {
+          "by_coin": {
+            "0GUSDT": 0.00383941252192151,
+            "1000000MOGUSDT": 0.0008683279060250258,
+            "1000BONKUSDT": 0.0031105841511356726,
+            "1000CATUSDT": 2.018900510745971e-05,
+            "1000FLOKIUSDT": 0.0005436596797719058,
+            "1000LUNCUSDT": -0.0018142283251257373,
+            "1000PEPEUSDT": 0.0027658889763114525,
+            "1000SATSUSDT": 0.004486389532444485,
+            "1000SHIBUSDT": 0.0017829123966668485,
+            "1000XECUSDT": -9.684968589411964e-05,
+            "1INCHUSDT": -2.0585967120503383e-06,
+            "1MBABYDOGEUSDT": -0.00017355570280644123,
+            "2ZUSDT": -0.0001811020443461325,
+            "4USDT": 0.004520847083384532,
+            "AAVEUSDT": 0.00044275607710117645,
+            "ACEUSDT": 0.016286081136497692,
+            "ACTUSDT": 0.0029323462809207027,
+            "ADAUSDT": -0.0011742122389084679,
+            "AEROUSDT": -0.0007397042439019412,
+            "AEVOUSDT": 0.001039255714094418,
+            "AI16ZUSDT": 0.00012015816827617103,
+            "AIAUSDT": -0.0034389093983290425,
+            "AIAUSDT-20260120": 0.0020082747585788373,
+            "AIGENSYNUSDT": -0.00262151145303261,
+            "AIOTUSDT": -0.004521072271782758,
+            "AIOUSDT": 0.00039273206718061054,
+            "AIXBTUSDT": -0.0030854980938434013,
+            "AKEUSDT": -0.029879492007792167,
+            "ALCHUSDT": 0.0004800588387561611,
+            "ALGOUSDT": -0.0007487771951971739,
+            "ALICEUSDT": -0.0024280483453760072,
+            "ALLOUSDT": -0.00449194232596918,
+            "ALPINEUSDT": 0.0035180338373215383,
+            "ALTUSDT": 0.0003890579860439766,
+            "ANIMEUSDT": -0.0012662565490121763,
+            "APEUSDT": -0.0010215993757850643,
+            "API3USDT": -0.0019202368546502623,
+            "APRUSDT": -0.00016220578390496385,
+            "APTUSDT": -0.0010741829677380775,
+            "ARBUSDT": -0.001799582940378405,
+            "ARCUSDT": -0.015339609245055601,
+            "ARIAUSDT": 0.01591732184489985,
+            "ARKMUSDT": 9.90527657084067e-05,
+            "ARUSDT": 0.0017008536354018353,
+            "ASTERUSDT": -0.00011601022849815041,
+            "ATHUSDT": -0.0008509829959213931,
+            "ATOMUSDT": 0.0011062195712694127,
+            "ATUSDT": 0.0004468395604338217,
+            "AUCTIONUSDT": -0.0006593570011572017,
+            "AVAXUSDT": 0.000525283640291536,
+            "AVNTUSDT": -0.004191980407721637,
+            "AWEUSDT": -0.0006797258089331296,
+            "AXLUSDT": -0.0009656073825741153,
+            "AXSUSDT": -0.0008042578649110328,
+            "B2USDT": 0.002052681266711426,
+            "BABYUSDT": -0.0003824472434530491,
+            "BAKEUSDT": 7.753709593784802e-05,
+            "BANANAS31USDT": -0.0027317269164949826,
+            "BANKUSDT": -0.004297528603045493,
+            "BANUSDT": 0.0018104605221219146,
+            "BARDUSDT": -0.003141579147310921,
+            "BASEDUSDT": 0.004929700238800606,
+            "BASUSDT": 0.0004079565547066501,
+            "BATUSDT": -0.0009763654455201914,
+            "BBUSDT": -0.003244631175886097,
+            "BCHUSDT": 0.0011467029672191193,
+            "BDXNUSDT": 0.005768058292869835,
+            "BEAMXUSDT": 0.0001914557224135255,
+            "BEATUSDT": -0.03154893414049696,
+            "BELUSDT": -0.0007725184960650187,
+            "BERAUSDT": -0.007545796446052891,
+            "BICOUSDT": 0.0020184286548252843,
+            "BILLUSDT": -0.0015633599288288106,
+            "BIOUSDT": -0.00649829646313068,
+            "BLESSUSDT": 0.005810603884940203,
+            "BLURUSDT": -0.0035849368454073977,
+            "BMTUSDT": -0.0018500286746981137,
+            "BNBUSDT": 0.0005174548160708082,
+            "BOMEUSDT": -0.005133049016957099,
+            "BRETTUSDT": 0.00019203757734040337,
+            "BREVUSDT": 0.0001572218586417486,
+            "BROCCOLI714USDT": 0.006229593954969805,
+            "BRUSDT": -0.012601950296759028,
+            "BSBUSDT": -0.009739029702492243,
+            "BTCUSDT": 0.0008704264646602909,
+            "BTRUSDT": -0.003815111522666177,
+            "BTWUSDT": -0.054091372447649805,
+            "BULLAUSDT": 0.008642221568783016,
+            "BUSDT": 0.0055607198009668575,
+            "C98USDT": -0.0004805157625873962,
+            "CAKEUSDT": 0.0022728865964432355,
+            "CAPUSDT": -0.007499173462796223,
+            "CCUSDT": -0.0032026437739638507,
+            "CELOUSDT": 0.000655108688203711,
+            "CFGUSDT": -0.0017675320472398275,
+            "CFXUSDT": 0.001496362673184452,
+            "CHIPUSDT": 0.0008436692466145177,
+            "CHZUSDT": -0.002170341252209153,
+            "CLOUSDT": -0.02031343240440247,
+            "COAIUSDT": 0.0023092108691110643,
+            "COLLECTUSDT": 0.0037114990708742674,
+            "COMPUSDT": -0.002525560400155445,
+            "COTIUSDT": 0.009655704937219248,
+            "CRVUSDT": 0.0019649494802450305,
+            "CUSDT": 0.000899230432450351,
+            "CYSUSDT": -0.023693565224114848,
+            "DAMUSDT": 0.0033137395509493387,
+            "DASHUSDT": -0.0002191856552972119,
+            "DEGOUSDT": -0.0033961575510011353,
+            "DENTUSDT": -0.0026726956974963403,
+            "DEXEUSDT": -0.012993049419846713,
+            "DODOXUSDT": -0.000793147553760157,
+            "DOGEUSDT": -0.0001628704308964296,
+            "DOGSUSDT": 0.0004237179691735165,
+            "DOLOUSDT": -0.0008684203467212449,
+            "DOODUSDT": -0.0012270914318121382,
+            "DOTUSDT": 0.004002132573647715,
+            "DRIFTUSDT": 0.00282386201422126,
+            "DUSDT": 0.003505577049528897,
+            "DUSKUSDT": -0.001013035721453056,
+            "DYDXUSDT": 0.006042035721272972,
+            "DYMUSDT": -0.0014958365677100638,
+            "EDENUSDT": -0.0021355259737529434,
+            "EDGEUSDT": 0.013669631525982181,
+            "EDUUSDT": 0.0009043656450976435,
+            "EGLDUSDT": 0.000233016478898639,
+            "EIGENUSDT": -0.0009281089587022582,
+            "ENAUSDT": 0.000985860492034009,
+            "ENJUSDT": 0.01006229166171027,
+            "ENSOUSDT": -0.00042225974541045534,
+            "EPICUSDT": -0.002800984712047993,
+            "ERAUSDT": -0.002544544198663506,
+            "ESPORTSUSDT": -0.0036213533897620142,
+            "ESPUSDT": -0.0005972457132358254,
+            "ETCUSDT": 0.0006484162405074246,
+            "ETHFIUSDT": -0.0008217771575801138,
+            "ETHUSDT": 0.001659567777538868,
+            "EULUSDT": -0.00010542862327150068,
+            "EVAAUSDT": 0.010661506374840715,
+            "FARTCOINUSDT": 0.008082571172165601,
+            "FETUSDT": 0.003454416868644658,
+            "FFUSDT": 0.003300319394927799,
+            "FHEUSDT": -0.0034808380381458038,
+            "FIDAUSDT": 0.0019502421520823986,
+            "FILUSDT": 0.0005276875938415963,
+            "FLOCKUSDT": -0.0023050130455149896,
+            "FLOWUSDT": -0.003456310779815387,
+            "FOGOUSDT": 0.0003433244251064406,
+            "FOLKSUSDT": 0.003966118417703674,
+            "FORMUSDT": 0.0045964624121138005,
+            "FUSDT": -0.0033564304903610093,
+            "GALAUSDT": 0.000845903378643704,
+            "GENIUSUSDT": 0.0007371810043289164,
+            "GIGGLEUSDT": 0.001417467045880891,
+            "GLMUSDT": -0.0001503293977976222,
+            "GMTUSDT": -0.0026533734965348793,
+            "GPSUSDT": 0.0012850677758899694,
+            "GRASSUSDT": 0.0033628854313337946,
+            "GUAUSDT": -0.011111003354453022,
+            "GUNUSDT": 0.003102121010942491,
+            "GWEIUSDT": -0.023311414219085527,
+            "HANAUSDT": 0.00016157206688714216,
+            "HBARUSDT": -0.000412146271789928,
+            "HEIUSDT": 0.005198240454754064,
+            "HEMIUSDT": -0.008080431141367002,
+            "HIFIUSDT": 0.0009066192780137407,
+            "HIGHUSDT": -0.00037141705482147394,
+            "HIPPOUSDT": 0.0039086475559655075,
+            "HOLOUSDT": -3.6932365806684035e-05,
+            "HOMEUSDT": 0.0007346589739702709,
+            "HUMAUSDT": -0.004406819390685846,
+            "HUSDT": -0.009925172225935999,
+            "HYPERUSDT": -0.000191280389761871,
+            "HYPEUSDT": 4.953581829416693e-05,
+            "ICNTUSDT": 0.0029575038394756697,
+            "ICPUSDT": 0.005858297049303815,
+            "IDOLUSDT": 0.0002038866299432013,
+            "IDUSDT": 0.0007354503982034538,
+            "IMXUSDT": -0.0002170800453879043,
+            "INJUSDT": 0.010789642706875454,
+            "INUSDT": -0.013086245900921164,
+            "IOSTUSDT": 0.0003529053162709259,
+            "IOUSDT": -0.0005185602500378028,
+            "IPUSDT": -0.0041951165881688665,
+            "IRYSUSDT": 0.0005082975942955177,
+            "JASMYUSDT": 0.00035419794337167044,
+            "JCTUSDT": 0.0007233245677233125,
+            "JELLYJELLYUSDT": 0.001007436101343095,
+            "JTOUSDT": 0.0011234753748343364,
+            "JUPUSDT": -0.0059935999234821714,
+            "KAITOUSDT": -0.014950495006178299,
+            "KASUSDT": 5.2449389301210936e-05,
+            "KATUSDT": 7.428998160382747e-05,
+            "KAVAUSDT": -0.001293818844067572,
+            "KDAUSDT": 0.0016608133796028966,
+            "KERNELUSDT": -0.0026334646230176915,
+            "KGENUSDT": 0.001363155992989956,
+            "KITEUSDT": -0.003858687431866,
+            "KMNOUSDT": -0.0005707113292764661,
+            "LABUSDT": -0.009580390173828389,
+            "LAUSDT": 0.0023659052366311233,
+            "LAYERUSDT": -0.0007053076557822797,
+            "LDOUSDT": -0.0017173938243492887,
+            "LIGHTUSDT": -0.018618020711737307,
+            "LINEAUSDT": 0.0033877193618444892,
+            "LINKUSDT": 0.0018518901413760798,
+            "LISTAUSDT": 0.0004710321921395405,
+            "LITUSDT-20251223": -0.0021006321290258983,
+            "LPTUSDT": -0.0019072240835522804,
+            "LSKUSDT": -0.0007439311458332541,
+            "LTCUSDT": -0.0007916344328137761,
+            "LUNA2USDT": -0.0020231029463185675,
+            "LYNUSDT": -0.009308137426464642,
+            "MAGICUSDT": -0.0014867253842183233,
+            "MAGMAUSDT": 0.010205737693285824,
+            "MANAUSDT": 0.000145547726040936,
+            "MAVUSDT": -0.0011546099660092101,
+            "MEGAUSDT": -0.004788631815968117,
+            "MELANIAUSDT": -0.0003002898520247254,
+            "MEMEUSDT": 0.0008437401263463936,
+            "MERLUSDT": -0.004435226721529695,
+            "METUSDT": 0.00278724711255616,
+            "MINAUSDT": -0.0019588627513432637,
+            "MIRAUSDT": -0.0010231100504795633,
+            "MITOUSDT": 0.0002727027376583053,
+            "MLNUSDT": -0.00015701711041211474,
+            "MMTUSDT": -0.0038789552655318746,
+            "MONUSDT": -0.009813155259481577,
+            "MOODENGUSDT": -0.005148925316345473,
+            "MORPHOUSDT": 0.0013713258233632444,
+            "MOVEUSDT": 0.0002560982893445411,
+            "MOVRUSDT": 0.0005423859787855245,
+            "MUBARAKUSDT": -0.007098796669792829,
+            "MUSDT": -0.0018447896232164779,
+            "MYXUSDT": -0.01245405064036683,
+            "NAORISUSDT": 0.003142550130216808,
+            "NEARUSDT": -0.001273810046664193,
+            "NEIROUSDT": 0.002338393024928734,
+            "NEOUSDT": -8.672658154096459e-05,
+            "NIGHTUSDT": -0.003060624547017208,
+            "NILUSDT": 0.0024941908578173934,
+            "NMRUSDT": -0.00028104549635007145,
+            "NOMUSDT": -0.003317181809800059,
+            "NOTUSDT": 0.00021353565108990508,
+            "NXPCUSDT": -5.094253497062844e-05,
+            "OGUSDT": 0.0005720052411827411,
+            "OMUSDT": 0.0036391433390330556,
+            "ONDOUSDT": -0.0010289121261850013,
+            "ONGUSDT": 0.002659368304354266,
+            "ONTUSDT": -0.0010638101748743647,
+            "ONUSDT": 0.00623776264602309,
+            "OPENUSDT": -0.0015927537101437248,
+            "OPGUSDT": -0.0009522882216524461,
+            "OPNUSDT": -5.4199258976386994e-05,
+            "OPUSDT": 0.003242578994746956,
+            "ORCAUSDT": -0.0006809300618130538,
+            "ORDIUSDT": -0.0007554621584476952,
+            "PARTIUSDT": -0.0010176361322433356,
+            "PAXGUSDT": -0.00174380335287838,
+            "PENDLEUSDT": -0.0036950434693467354,
+            "PENGUUSDT": -0.0021365274314149177,
+            "PEOPLEUSDT": 0.0015152739596083274,
+            "PHAUSDT": -0.00040451903461348297,
+            "PIEVERSEUSDT": -0.0041494208443200705,
+            "PIPPINUSDT": -0.02107120601313401,
+            "PIXELUSDT": 0.001824011323529651,
+            "PLAYUSDT": -0.005843639600265975,
+            "PLUMEUSDT": -0.0019783515703042376,
+            "POLUSDT": 0.0008448381086929679,
+            "POPCATUSDT": 0.0015887169423965835,
+            "PORT3USDT": 0.0005569915917437405,
+            "PORTALUSDT": -0.003908428271687244,
+            "POWERUSDT": -0.006506029131355294,
+            "PROMUSDT": 0.02370589232432769,
+            "PROVEUSDT": 0.0016669237782075041,
+            "PTBUSDT": 0.003783804867219333,
+            "PUMPBTCUSDT": -0.0005913827608978116,
+            "PUMPUSDT": 0.006615095084285729,
+            "PYTHUSDT": 0.0012328810168382017,
+            "QNTUSDT": 0.0005681535439058428,
+            "QTUMUSDT": 0.00026476091013453426,
+            "QUSDT": 0.0031700104349657978,
+            "RAVEUSDT": 0.011816139782932115,
+            "RAYSOLUSDT": 0.001562919364111287,
+            "REDUSDT": -0.00020418144057135056,
+            "RENDERUSDT": 0.0028397078498227867,
+            "RESOLVUSDT": -0.010872175739381575,
+            "REUSDT": 0.004175886517305572,
+            "REZUSDT": -0.002687772828673091,
+            "RIFUSDT": 0.00386539981829212,
+            "RIVERUSDT": 0.056090294249447795,
+            "ROBOUSDT": -0.0012275145585885962,
+            "ROSEUSDT": 0.0011400811061872112,
+            "RUNEUSDT": 7.229648069331428e-05,
+            "SAGAUSDT": -0.002744059107263804,
+            "SAHARAUSDT": 0.0016722573359355933,
+            "SANDUSDT": 0.0016658578625204038,
+            "SAPIENUSDT": -0.001976870357482239,
+            "SEIUSDT": -0.0001380095775071104,
+            "SENTUSDT": -0.00035757773722109123,
+            "SIGNUSDT": 0.0032855407443229956,
+            "SIRENUSDT": 0.008108639735988323,
+            "SKLUSDT": 7.571020825654893e-05,
+            "SKRUSDT": 0.0008361184276313087,
+            "SKYAIUSDT": -0.004914785796333736,
+            "SLXUSDT": -0.00037917332467191285,
+            "SNXUSDT": 0.002856346090271327,
+            "SOLUSDT": 0.0003472415003809605,
+            "SOLVUSDT": 2.391829237433629e-06,
+            "SOMIUSDT": -0.00018336506064691886,
+            "SOONUSDT": -0.0015074027356541317,
+            "SOPHUSDT": -0.002476760972373695,
+            "SPACEUSDT": 0.0003127512453569733,
+            "SPKUSDT": -2.989913297795889e-05,
+            "SPXUSDT": -0.0013178311698464748,
+            "SQDUSDT": 0.000650109052050083,
+            "STABLEUSDT": -0.004655755531564508,
+            "STBLUSDT": 0.004325064836950529,
+            "STGUSDT": -0.003741767507010662,
+            "STOUSDT": -0.003651405250940833,
+            "STRKUSDT": 0.0006907449983253285,
+            "STXUSDT": 0.0019528728382260036,
+            "SUIUSDT": -0.0012541621995097686,
+            "SUNUSDT": 0.00017751311142782188,
+            "SUPERUSDT": -0.000931786215055168,
+            "SUSDT": 0.00020972631316341575,
+            "SWARMSUSDT": 0.009395043698127879,
+            "SYNUSDT": 0.003924835086098396,
+            "SYRUPUSDT": 0.0019319805545987435,
+            "TACUSDT": 0.0005852251920416715,
+            "TAKEUSDT": -0.00011674666035147967,
+            "TAOUSDT": -0.0038005459064938624,
+            "TAUSDT": 0.004307323749354941,
+            "THETAUSDT": 0.0004981716362616427,
+            "THEUSDT": -0.0017675545329772636,
+            "TIAUSDT": 0.0005239422499446625,
+            "TLMUSDT": 0.005239059518960229,
+            "TNSRUSDT": -0.0025501682178738303,
+            "TONUSDT": 0.0003120372898021178,
+            "TOWNSUSDT": -0.0005490861110923079,
+            "TRADOORUSDT": -0.00922421783644336,
+            "TRBUSDT": 0.0021037878808821487,
+            "TREEUSDT": 0.0013496511063262949,
+            "TRIAUSDT": -0.004859562202915132,
+            "TRUMPUSDT": -0.004429855845374417,
+            "TRUTHUSDT": 0.002640900030270613,
+            "TRXUSDT": 0.0004526449819000441,
+            "TSTUSDT": 0.002035245251492817,
+            "TURBOUSDT": -0.0004019277418447452,
+            "TUTUSDT": -0.010012426635270593,
+            "TWTUSDT": 0.001625134509487959,
+            "UAIUSDT": -0.0029489422870068115,
+            "UBUSDT": -0.005151178851152751,
+            "UNIUSDT": -0.0032835078773249173,
+            "USDCUSDT": -1.6217363728473018e-05,
+            "USELESSUSDT": 0.0054187636617585066,
+            "USTCUSDT": -2.109937984099173e-05,
+            "USUALUSDT": 0.0005634776856856289,
+            "USUSDT": 0.003933490720939591,
+            "VANRYUSDT": -0.0019432365874676887,
+            "VELVETUSDT": -0.0016473630678635297,
+            "VETUSDT": -0.00042754910219674184,
+            "VINEUSDT": 0.00336529959948885,
+            "VIRTUALUSDT": 0.007878677554943396,
+            "VTHOUSDT": -0.0012091918877025043,
+            "VVVUSDT": -0.013663669707588363,
+            "WALUSDT": -0.0022491012546214197,
+            "WETUSDT": -0.0013218528758658407,
+            "WIFUSDT": 0.005425265136824275,
+            "WLDUSDT": 0.01655697105271066,
+            "WLFIUSDT": -0.0021416318905316837,
+            "WUSDT": -0.00015169968501987214,
+            "XAIUSDT": -0.0003647319584210673,
+            "XANUSDT": -0.001930851940400106,
+            "XLMUSDT": -0.00018019429319843984,
+            "XMRUSDT": -0.007304454737755405,
+            "XNYUSDT": 0.0018733665471856167,
+            "XPINUSDT": 0.005215087947732317,
+            "XPLUSDT": 0.0018407316431001382,
+            "XRPUSDT": -0.0005050582168555663,
+            "XTZUSDT": 0.0019366635310185385,
+            "XVGUSDT": -0.00045295026852408294,
+            "YBUSDT": -7.045303330822978e-05,
+            "YGGUSDT": 0.0008675461613023203,
+            "ZAMAUSDT": -0.00010820927608540639,
+            "ZBTUSDT": -0.010198036997680451,
+            "ZECUSDT": -0.01215897158548958,
+            "ZENUSDT": 0.004905329729926422,
+            "ZEREBROUSDT": 0.004606553069441509,
+            "ZILUSDT": 0.0004580754585493512,
+            "ZKPUSDT": -0.0002658076984682111,
+            "ZKUSDT": -0.0015485943653910108,
+            "ZORAUSDT": -0.000254364966709369,
+            "ZROUSDT": 0.0030312961950661596
+          },
+          "by_entry_year": {
+            "2025": {
+              "fees": 0.00606256093435355,
+              "funding": 0.0955363486967743,
+              "gross_bp_of_stake": 62.43410037843023,
+              "net_bp_of_stake": 52.61582798286066,
+              "price": -0.05698470512080471,
+              "stake": 6.17477361606838,
+              "trades": 1067
+            },
+            "2026": {
+              "fees": 0.017146227213779088,
+              "funding": 0.2735694276349645,
+              "gross_bp_of_stake": -125.12528493511059,
+              "net_bp_of_stake": -135.0194570796071,
+              "price": -0.4904068279099958,
+              "stake": 17.32962289656181,
+              "trades": 1905
+            }
+          },
+          "by_interval": {
+            "1h": 0.0839714328596396,
+            "4h": -0.3177755765897557,
+            "8h": 0.03230959888292299
+          },
+          "by_leg": {
+            "long": -0.04088228737627855,
+            "short": -0.1606122574709149
+          },
+          "by_month": {
+            "2025-10": -0.019632747474459224,
+            "2025-11": 0.017664764948187927,
+            "2025-12": -0.0013294311077889976,
+            "2026-01": 0.03485193870317427,
+            "2026-02": -0.026873631222151837,
+            "2026-03": -0.015120393671798524,
+            "2026-04": -0.05064007932023569,
+            "2026-05": -0.036938142075074155,
+            "2026-06": -0.016212550465169156,
+            "2026-07": -0.016193419834039952,
+            "2026-08": -0.0430794088146345,
+            "2026-09": -0.027991444513204164
+          },
+          "fees": 0.02320878814813266,
+          "funding": 0.36910577633173836,
+          "price": -0.5473915330308006,
+          "trades": 2972
+        },
+        "fills": {
+          "fallback": 0,
+          "stamp": 5835
+        },
+        "flags": {
+          "delisting_fallback": 8,
+          "worst_case_liquidation": 4
+        },
+        "gates": {
+          "G2": false,
+          "G5": true,
+          "G7": false,
+          "G9": false
+        },
+        "numbers": {
+          "G2": {
+            "stressed_return": -0.22470333299532613
+          },
+          "G5": {
+            "drawdown": 0.2660102421134246,
+            "limit": 0.32685737112159696
+          },
+          "G7": {
+            "without_best_days": -0.30284769418725266,
+            "without_best_month": -0.23634648355036791
+          },
+          "G9": {
+            "without_best_coin": -0.2575848390966413
+          }
+        },
+        "passed": false,
+        "preflight": {
+          "admitted": true,
+          "checked_by_the_build": [
+            "funding"
+          ],
+          "fallback_requires_preflight": false,
+          "holdout_end": "2026-10-01T00:00:00+00:00",
+          "holdout_start": "2025-10-01T00:00:00+00:00",
+          "recorded_unknowns": {},
+          "requested_venue": "binance",
+          "required_inputs": [
+            "klines",
+            "mark_prices"
+          ],
+          "selected_venue": "binance"
+        },
+        "receipts_sha256": "1e9c0f1937b5e35c464a8df9b45f45e143d15e190d56d975c124fe5385dd8c09",
+        "replays": "cf1202aa-d6a8-41f9-98b2-18ca40009150",
+        "returns_sha256": "cb9314218c68e44aea57d2c2abe8dc0f1ff84c70ed73ce8cc34a117a77fc1dfa",
+        "set": "spark"
+      },
+      "outcome": "dead",
+      "search": {
+        "batch": {
+          "0d4941f3-5ddf-456a-ada5-acb80af3a08f": {
+            "dsr": 0.8672719025203957,
+            "fills": {
+              "fallback": 0,
+              "stamp": 39248
+            },
+            "gates": {
+              "G1": true,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.984016358848957,
+                "daily_sharpe": 0.10384816250318742,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.8672719025203957,
+                "effective_sample": 1881.0952974274967,
+                "exposures": {
+                  "B": 0.002488194574349881,
+                  "M_LS": 0.01372983753472182
+                },
+                "kurtosis": 21.961246264123083,
+                "luck_sharpe": 0.0794857213043298,
+                "skewness": 1.5085323733174663,
+                "standard_error": 0.021877437902189927
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.8553611472287822
+                },
+                "G5": {
+                  "drawdown": 0.08664530711028506,
+                  "limit": 0.21758242139687156
+                },
+                "G7": {
+                  "without_best_days": 0.8583440510770944,
+                  "without_best_month": 0.890005776125947
+                },
+                "G9": {
+                  "without_best_coin": 0.9107748594091303
+                }
+              },
+              "raw": {
+                "annual_sharpe": 2.0140737685704417,
+                "daily_sharpe": 0.1054214392331195,
+                "effective_sample": 1847.0894423517334,
+                "kurtosis": 22.51458591184757,
+                "skewness": 1.5543104038858326,
+                "standard_error": 0.022029669595724402
+              },
+              "stressed_return": 0.8553611472287822,
+              "total_return": 1.008522520130089
+            },
+            "status": "completed"
+          },
+          "2dc7f42e-208a-4aa2-9225-54ae8c645e4e": {
+            "dsr": 0.7973943313389136,
+            "fills": {
+              "fallback": 0,
+              "stamp": 28956
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.921284952560131,
+                "daily_sharpe": 0.10056465062825765,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.7973943313389136,
+                "effective_sample": 1792.4875513849324,
+                "exposures": {
+                  "B": 0.0006202295100094446,
+                  "M_LS": 0.030353020434258176
+                },
+                "kurtosis": 11.550925260431615,
+                "luck_sharpe": 0.08142662688118311,
+                "skewness": 0.7912917863387531,
+                "standard_error": 0.02299275611393731
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.7612989965378709
+                },
+                "G5": {
+                  "drawdown": 0.09177870325510229,
+                  "limit": 0.19365116782585665
+                },
+                "G7": {
+                  "without_best_days": 0.7482487052281062,
+                  "without_best_month": 0.7836994084794713
+                },
+                "G9": {
+                  "without_best_coin": 0.7818907604592751
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.9648437411432889,
+                "daily_sharpe": 0.10284462182660507,
+                "effective_sample": 1772.3247001599655,
+                "kurtosis": 11.804373403193672,
+                "skewness": 0.8333773653009762,
+                "standard_error": 0.02307144395832566
+              },
+              "stressed_return": 0.7612989965378709,
+              "total_return": 0.8756580807038011
+            },
+            "status": "completed"
+          },
+          "82ade0a2-89a0-4ee2-9fc9-810bd25281ea": {
+            "dsr": 0.4594148624076956,
+            "fills": {
+              "fallback": 0,
+              "stamp": 34938
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.472564913903828,
+                "daily_sharpe": 0.0770775703504262,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.4594148624076956,
+                "effective_sample": 1888.5093346286587,
+                "exposures": {
+                  "B": 0.0017172092548263175,
+                  "M_LS": 0.012179485100094808
+                },
+                "kurtosis": 20.52605900337794,
+                "luck_sharpe": 0.07932954266905747,
+                "skewness": 1.3918582245964577,
+                "standard_error": 0.022098098393267616
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.6052452358725604
+                },
+                "G5": {
+                  "drawdown": 0.10534208095728459,
+                  "limit": 0.21548970185708918
+                },
+                "G7": {
+                  "without_best_days": 0.5894964666414343,
+                  "without_best_month": 0.6255574595316495
+                },
+                "G9": {
+                  "without_best_coin": 0.6531073918053467
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.4974549966892392,
+                "daily_sharpe": 0.07838037682693971,
+                "effective_sample": 1864.1632471799905,
+                "kurtosis": 20.982546187663807,
+                "skewness": 1.4291342601615917,
+                "standard_error": 0.022205235488509636
+              },
+              "stressed_return": 0.6052452358725604,
+              "total_return": 0.7426201365918276
+            },
+            "status": "completed"
+          },
+          "a362c7e8-54a0-4c8d-a2d9-7ae33f8e803f": {
+            "dsr": 0.7174943077617418,
+            "fills": {
+              "fallback": 0,
+              "stamp": 32673
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.7489714357880008,
+                "daily_sharpe": 0.09154534894183936,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.7174943077617418,
+                "effective_sample": 1927.1134805998392,
+                "exposures": {
+                  "B": 0.003304715844022066,
+                  "M_LS": 0.025070224092848037
+                },
+                "kurtosis": 6.7536958658102675,
+                "luck_sharpe": 0.0785309540882852,
+                "skewness": 0.292242275301247,
+                "standard_error": 0.022617448319853142
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.6625181875216175
+                },
+                "G5": {
+                  "drawdown": 0.091765868145114,
+                  "limit": 0.1907004545689001
+                },
+                "G7": {
+                  "without_best_days": 0.6934609243657652,
+                  "without_best_month": 0.7006381890120277
+                },
+                "G9": {
+                  "without_best_coin": 0.6993594792371263
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.8026626141811108,
+                "daily_sharpe": 0.09435567366214061,
+                "effective_sample": 1888.500089216502,
+                "kurtosis": 6.7923161816607305,
+                "skewness": 0.3515014595179087,
+                "standard_error": 0.022782891623628863
+              },
+              "stressed_return": 0.6625181875216175,
+              "total_return": 0.7911386497679668
+            },
+            "status": "completed"
+          },
+          "cad6f6f5-319f-43e3-8c09-97ac526e35ab": {
+            "dsr": 0.3930605685181665,
+            "fills": {
+              "fallback": 0,
+              "stamp": 31318
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.3901862173675121,
+                "daily_sharpe": 0.07276567230253547,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.3930605685181665,
+                "effective_sample": 1917.2450610338256,
+                "exposures": {
+                  "B": -0.001649133360283248,
+                  "M_LS": 0.0010574271655615559
+                },
+                "kurtosis": 20.790981527033082,
+                "luck_sharpe": 0.07873280145267796,
+                "skewness": 1.367951963144945,
+                "standard_error": 0.021990450153269496
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.5468617953347393
+                },
+                "G5": {
+                  "drawdown": 0.14233759102377858,
+                  "limit": 0.21041697445432156
+                },
+                "G7": {
+                  "without_best_days": 0.5183456770063399,
+                  "without_best_month": 0.5755897161423171
+                },
+                "G9": {
+                  "without_best_coin": 0.5767913088945749
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.3825472036495512,
+                "daily_sharpe": 0.07236582805003791,
+                "effective_sample": 1925.4680413209176,
+                "kurtosis": 20.7632355717342,
+                "skewness": 1.3539424192442358,
+                "standard_error": 0.021958064112388643
+              },
+              "stressed_return": 0.5468617953347393,
+              "total_return": 0.6694947279207284
+            },
+            "status": "completed"
+          },
+          "cf1202aa-d6a8-41f9-98b2-18ca40009150": {
+            "dsr": 0.86911271668408,
+            "fills": {
+              "fallback": 0,
+              "stamp": 37210
+            },
+            "gates": {
+              "G1": true,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 2.007992314333927,
+                "daily_sharpe": 0.10510312136996655,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.86911271668408,
+                "effective_sample": 1837.1345349338176,
+                "exposures": {
+                  "B": 0.004999464920756809,
+                  "M_LS": 0.042305384260029985
+                },
+                "kurtosis": 29.341549596449152,
+                "luck_sharpe": 0.08043110548556014,
+                "skewness": 1.8150795380775415,
+                "standard_error": 0.021985268837810056
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.859606780409917
+                },
+                "G5": {
+                  "drawdown": 0.09668114449769127,
+                  "limit": 0.20986932698476896
+                },
+                "G7": {
+                  "without_best_days": 0.8477719508129349,
+                  "without_best_month": 0.8900989180393386
+                },
+                "G9": {
+                  "without_best_coin": 0.9140924630896851
+                }
+              },
+              "raw": {
+                "annual_sharpe": 2.0824038914942995,
+                "daily_sharpe": 0.10899800133030721,
+                "effective_sample": 1765.4723204529687,
+                "kurtosis": 31.12826029931873,
+                "skewness": 1.9974318585730617,
+                "standard_error": 0.022227637806373508
+              },
+              "stressed_return": 0.859606780409917,
+              "total_return": 1.0057738923381727
+            },
+            "status": "completed"
+          },
+          "d3eb6678-2dc5-4bac-bb12-93540c605537": {
+            "dsr": 0.5070898788262199,
+            "fills": {
+              "fallback": 0,
+              "stamp": 30912
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.465645080186731,
+                "daily_sharpe": 0.0767153696996387,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.5070898788262199,
+                "effective_sample": 2039.6613454688013,
+                "exposures": {
+                  "B": -0.0007756676160192588,
+                  "M_LS": 0.002093831661300401
+                },
+                "kurtosis": 22.07179392177575,
+                "luck_sharpe": 0.07633355447407404,
+                "skewness": 1.1743748005668417,
+                "standard_error": 0.021483331659566056
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.6002461944439037
+                },
+                "G5": {
+                  "drawdown": 0.11233529395422082,
+                  "limit": 0.21390306857561314
+                },
+                "G7": {
+                  "without_best_days": 0.5606062710140913,
+                  "without_best_month": 0.6332690361423324
+                },
+                "G9": {
+                  "without_best_coin": 0.6038176218779286
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.4643313876980812,
+                "daily_sharpe": 0.07664660789209007,
+                "effective_sample": 2043.2724044535541,
+                "kurtosis": 22.091664226467323,
+                "skewness": 1.1728796393504026,
+                "standard_error": 0.021466257640496457
+              },
+              "stressed_return": 0.6002461944439037,
+              "total_return": 0.7208465229637604
+            },
+            "status": "completed"
+          },
+          "df00f7e7-423d-498b-851d-c44088484d5a": {
+            "dsr": 0.725701098836733,
+            "fills": {
+              "fallback": 0,
+              "stamp": 39493
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.7854745230042213,
+                "daily_sharpe": 0.09345600785157603,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.725701098836733,
+                "effective_sample": 1852.0983063156398,
+                "exposures": {
+                  "B": 0.001470631265780478,
+                  "M_LS": 0.017372791797487193
+                },
+                "kurtosis": 20.653251792424204,
+                "luck_sharpe": 0.0801055305620106,
+                "skewness": 1.3484233092535964,
+                "standard_error": 0.02225589168840234
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.7542416870010138
+                },
+                "G5": {
+                  "drawdown": 0.08888193503284503,
+                  "limit": 0.21743671592450584
+                },
+                "G7": {
+                  "without_best_days": 0.7612838791699258,
+                  "without_best_month": 0.7913399636215221
+                },
+                "G9": {
+                  "without_best_coin": 0.8064323348140655
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.8150715364769585,
+                "daily_sharpe": 0.09500518634046158,
+                "effective_sample": 1818.5204635973262,
+                "kurtosis": 21.10768099774703,
+                "skewness": 1.3899742519938763,
+                "standard_error": 0.022416684970412392
+              },
+              "stressed_return": 0.7542416870010138,
+              "total_return": 0.9082659808494835
+            },
+            "status": "completed"
+          },
+          "fae9dd3b-e8f2-47e0-80bd-d0694c73504f": {
+            "dsr": 0.5349615993842987,
+            "fills": {
+              "fallback": 0,
+              "stamp": 34517
+            },
+            "gates": {
+              "G1": false,
+              "G2": true,
+              "G3": true,
+              "G4": true,
+              "G5": true,
+              "G6": true,
+              "G7": true,
+              "G8": true,
+              "G9": true
+            },
+            "stats": {
+              "alpha": {
+                "annual_sharpe": 1.526190889899428,
+                "daily_sharpe": 0.07988448222126077,
+                "dropped_factors": [
+                  "M_LO"
+                ],
+                "dsr": 0.5349615993842987,
+                "effective_sample": 1955.3866287992767,
+                "exposures": {
+                  "B": 0.004586167620202885,
+                  "M_LS": 0.009573944723332771
+                },
+                "kurtosis": 21.443040300141078,
+                "luck_sharpe": 0.07796114304003415,
+                "skewness": 1.1724112295109188,
+                "standard_error": 0.021918842314838198
+              },
+              "numbers": {
+                "G2": {
+                  "stressed_return": 0.6284228885761077
+                },
+                "G5": {
+                  "drawdown": 0.10654386190748955,
+                  "limit": 0.21258312926836856
+                },
+                "G7": {
+                  "without_best_days": 0.6230746342841997,
+                  "without_best_month": 0.6649733121093272
+                },
+                "G9": {
+                  "without_best_coin": 0.6783745877781078
+                }
+              },
+              "raw": {
+                "annual_sharpe": 1.5619108930047618,
+                "daily_sharpe": 0.0817541526352936,
+                "effective_sample": 1920.8267157728822,
+                "kurtosis": 22.583751117586694,
+                "skewness": 1.1934382169885447,
+                "standard_error": 0.022109825681420947
+              },
+              "stressed_return": 0.6284228885761077,
+              "total_return": 0.7641374258344538
+            },
+            "status": "completed"
+          }
+        },
+        "frozen": {
+          "diagnostics": {
+            "by_entry_year": {
+              "2020": {
+                "fees": 0.019673331885839692,
+                "funding": 0.07828735074075781,
+                "gross_bp_of_stake": 203.92899788948958,
+                "net_bp_of_stake": 193.8442307388008,
+                "price": 0.3195366938483749,
+                "stake": 19.50796839617268,
+                "trades": 474
+              },
+              "2021": {
+                "fees": 0.028102536748699794,
+                "funding": 0.08000423101333065,
+                "gross_bp_of_stake": 133.1849456963543,
+                "net_bp_of_stake": 123.04603928794855,
+                "price": 0.28915144318269004,
+                "stake": 27.71752259731001,
+                "trades": 2788
+              },
+              "2022": {
+                "fees": 0.026703881389595775,
+                "funding": 0.06873935604092118,
+                "gross_bp_of_stake": 37.7013012371,
+                "net_bp_of_stake": 27.79269336319632,
+                "price": 0.03286634773513337,
+                "stake": 26.95018485889006,
+                "trades": 3364
+              },
+              "2023": {
+                "fees": 0.027047523700046396,
+                "funding": 0.06470750238916181,
+                "gross_bp_of_stake": 19.348355947074555,
+                "net_bp_of_stake": 9.296859080184008,
+                "price": -0.012643106114089964,
+                "stake": 26.908951033094837,
+                "trades": 3652
+              },
+              "2024": {
+                "fees": 0.026469974527914223,
+                "funding": 0.05679073436747793,
+                "gross_bp_of_stake": 61.94231299042465,
+                "net_bp_of_stake": 51.89255304677228,
+                "price": 0.10635858026786743,
+                "stake": 26.338912248976854,
+                "trades": 4961
+              },
+              "2025": {
+                "fees": 0.018169863676159453,
+                "funding": 0.11137146191168865,
+                "gross_bp_of_stake": 36.94870583217917,
+                "net_bp_of_stake": 27.096423525418214,
+                "price": -0.04322959111688723,
+                "stake": 18.442288913798883,
+                "trades": 3529
+              }
+            },
+            "fees": 0.14616711192825552,
+            "funding": 0.4599006364633384,
+            "price": 0.6920403678030893,
+            "trades": 18768
+          },
+          "dsr": 0.86911271668408,
+          "fills": {
+            "fallback": 0,
+            "stamp": 37210
+          },
+          "flags": [
+            "delisting_fallback:BTTUSDT",
+            "delisting_fallback:NUUSDT",
+            "worst_case_liquidation:depleted_collateral:LUNAUSDT:2022-05-12T08:00:00+00:00",
+            "delisting_fallback:ANCUSDT",
+            "delisting_fallback:AKROUSDT",
+            "delisting_fallback:DODOUSDT",
+            "delisting_fallback:SCUSDT",
+            "delisting_fallback:BTSUSDT",
+            "delisting_fallback:BLZUSDT",
+            "delisting_fallback:FTTUSDT",
+            "delisting_fallback:RAYUSDT",
+            "delisting_fallback:SRMUSDT",
+            "delisting_fallback:COCOSUSDT",
+            "delisting_fallback:STRAXUSDT",
+            "delisting_fallback:CTKUSDT",
+            "delisting_fallback:DGBUSDT",
+            "delisting_fallback:WAVESUSDT",
+            "delisting_fallback:MATICUSDT",
+            "delisting_fallback:KEYUSDT",
+            "delisting_fallback:LOOMUSDT",
+            "delisting_fallback:XEMUSDT",
+            "delisting_fallback:BONDUSDT",
+            "delisting_fallback:MAVIAUSDT",
+            "delisting_fallback:DARUSDT",
+            "delisting_fallback:FTMUSDT",
+            "delisting_fallback:LITUSDT",
+            "worst_case_liquidation:depleted_collateral:BANUSDT:2025-02-04T12:00:00+00:00",
+            "delisting_fallback:VIDTUSDT",
+            "delisting_fallback:LOKAUSDT",
+            "worst_case_liquidation:funding_order:MYXUSDT:2025-09-08T08:00:00+00:00",
+            "delisting_fallback:OMNIUSDT",
+            "delisting_fallback:NEIROETHUSDT"
+          ],
+          "gates": {
+            "G1": true,
+            "G2": true,
+            "G3": true,
+            "G4": true,
+            "G5": true,
+            "G6": true,
+            "G7": true,
+            "G8": true,
+            "G9": true
+          },
+          "stats": {
+            "alpha": {
+              "annual_sharpe": 2.007992314333927,
+              "daily_sharpe": 0.10510312136996655,
+              "dropped_factors": [
+                "M_LO"
+              ],
+              "dsr": 0.86911271668408,
+              "effective_sample": 1837.1345349338176,
+              "exposures": {
+                "B": 0.004999464920756809,
+                "M_LS": 0.042305384260029985
+              },
+              "kurtosis": 29.341549596449152,
+              "luck_sharpe": 0.08043110548556014,
+              "skewness": 1.8150795380775415,
+              "standard_error": 0.021985268837810056
+            },
+            "numbers": {
+              "G2": {
+                "stressed_return": 0.859606780409917
+              },
+              "G5": {
+                "drawdown": 0.09668114449769127,
+                "limit": 0.20986932698476896
+              },
+              "G7": {
+                "without_best_days": 0.8477719508129349,
+                "without_best_month": 0.8900989180393386
+              },
+              "G9": {
+                "without_best_coin": 0.9140924630896851
+              }
+            },
+            "raw": {
+              "annual_sharpe": 2.0824038914942995,
+              "daily_sharpe": 0.10899800133030721,
+              "effective_sample": 1765.4723204529687,
+              "kurtosis": 31.12826029931873,
+              "skewness": 1.9974318585730617,
+              "standard_error": 0.022227637806373508
+            },
+            "stressed_return": 0.859606780409917,
+            "total_return": 1.0057738923381727
+          },
+          "status": "completed"
+        }
+      }
+    }
+  },
+  "trial_count": 2001
+}

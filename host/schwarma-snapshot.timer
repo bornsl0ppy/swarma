@@ -1,0 +1,9 @@
+[Unit]
+Description=Snapshot the tank/schwarma ZFS dataset every day
+
+[Timer]
+OnCalendar=*-*-* 03:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target
