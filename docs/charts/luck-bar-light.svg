@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Every strategy tested raises the bar for the next one</title>
+<desc id="description">Line chart on a log scale. One strategy needs an alpha Sharpe of 0.35, twenty need 1.14, and this project&#x27;s 2,001 need 1.79.</desc>
+<rect width="760" height="360" rx="8" fill="#fcfcfb"/>
+<text x="24.0" y="34.0" font-size="17" font-weight="600" fill="#0b0b0b" text-anchor="start">Every strategy tested raises the bar for the next one</text>
+<text x="24.0" y="56.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start">Annualized alpha Sharpe needed to pass G1 (Deflated Sharpe 0.8) on 5.75 years of daily returns</text>
+<line x1="64.0" y1="304.0" x2="600.0" y2="304.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="54.0" y="308.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">0.0</text>
+<line x1="64.0" y1="260.0" x2="600.0" y2="260.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54.0" y="264.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">0.5</text>
+<line x1="64.0" y1="216.0" x2="600.0" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54.0" y="220.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">1.0</text>
+<line x1="64.0" y1="172.0" x2="600.0" y2="172.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54.0" y="176.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">1.5</text>
+<line x1="64.0" y1="128.0" x2="600.0" y2="128.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54.0" y="132.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">2.0</text>
+<line x1="64.0" y1="84.0" x2="600.0" y2="84.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54.0" y="88.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">2.5</text>
+<text x="64.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">1</text>
+<text x="198.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">10</text>
+<text x="332.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">100</text>
+<text x="466.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">1,000</text>
+<text x="600.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">10,000</text>
+<text x="332.0" y="348.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle">Strategies tested (log scale)</text>
+<path d="M64.0,273.1 L104.3,254.0 L127.9,241.8 L144.7,234.5 L157.7,229.3 L168.3,225.4 L177.2,222.2 L185.0,219.6 L191.9,217.3 L198.0,215.3 L203.5,213.6 L208.6,212.0 L213.3,210.6 L217.6,209.3 L221.6,208.1 L225.4,207.0 L228.9,206.0 L232.2,205.1 L235.4,204.2 L238.3,203.4 L241.2,202.6 L243.9,201.8 L246.5,201.1 L248.9,200.5 L251.3,199.8 L253.6,199.2 L257.9,198.1 L260.0,197.5 L261.9,197.0 L265.7,196.0 L267.5,195.6 L270.9,194.7 L272.5,194.3 L275.7,193.5 L278.7,192.8 L281.5,192.0 L284.2,191.4 L286.8,190.7 L289.3,190.1 L291.7,189.6 L293.9,189.0 L297.2,188.2 L300.3,187.5 L302.3,187.0 L305.1,186.4 L307.8,185.7 L310.4,185.1 L312.9,184.6 L316.0,183.8 L318.3,183.3 L321.2,182.7 L323.9,182.0 L326.5,181.5 L329.0,180.9 L332.0,180.2 L334.8,179.6 L337.5,179.0 L340.1,178.4 L342.6,177.9 L345.4,177.3 L348.2,176.7 L350.7,176.1 L353.6,175.5 L356.0,175.0 L358.6,174.5 L361.5,173.9 L364.2,173.3 L366.8,172.7 L369.7,172.2 L372.3,171.6 L374.9,171.1 L377.6,170.5 L380.2,170.0 L382.9,169.4 L385.6,168.9 L388.3,168.4 L390.9,167.8 L393.6,167.3 L396.3,166.8 L399.0,166.2 L401.7,165.7 L404.4,165.2 L407.0,164.7 L409.7,164.1 L412.4,163.6 L415.1,163.1 L417.8,162.6 L420.4,162.1 L423.2,161.5 L425.8,161.0 L428.5,160.5 L431.2,160.0 L433.8,159.5 L436.6,159.0 L439.2,158.5 L441.9,158.0 L444.6,157.5 L447.2,157.0 L450.0,156.5 L452.6,156.1 L455.3,155.6 L458.0,155.1 L460.6,154.6 L463.3,154.1 L466.0,153.6 L468.7,153.2 L471.3,152.7 L474.0,152.2 L476.7,151.7 L479.4,151.2 L482.1,150.8 L484.7,150.3 L487.4,149.8 L490.1,149.4 L492.8,148.9 L495.5,148.4 L498.2,148.0 L500.8,147.5 L503.5,147.1 L506.2,146.6 L508.9,146.1 L511.6,145.7 L514.2,145.2 L516.9,144.8 L519.6,144.3 L522.3,143.9 L525.0,143.4 L527.6,143.0 L530.3,142.5 L533.0,142.1 L535.7,141.7 L538.4,141.2 L541.0,140.8 L543.7,140.3 L546.4,139.9 L549.1,139.5 L551.8,139.0 L554.4,138.6 L557.1,138.2 L559.8,137.7 L562.5,137.3 L565.2,136.9 L567.8,136.4 L570.5,136.0 L573.2,135.6 L575.9,135.2 L578.6,134.7 L581.2,134.3 L583.9,133.9 L586.6,133.5 L589.3,133.1 L592.0,132.6 L594.6,132.2 L597.3,131.8 L600.0,131.4" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="273.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="74.0" y="293.1" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">1 idea: 0.35</text>
+<circle cx="238.3" cy="203.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="248.3" y="223.4" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">20, a small study: 1.14</text>
+<circle cx="506.4" cy="146.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="516.4" y="166.6" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">2,001, this project: 1.79</text>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GJVOzepPXvHGqgtkO1YjleuRlkw</id>
+  <title>arXiv Query: search_query=&amp;id_list=2408.05382v1&amp;start=0&amp;max_results=1</title>
+  <updated>2026-10-20T14:58:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=1&amp;id_list=2408.05382v1" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2408.05382v1</id>
+    <title>Optimizing Portfolio with Two-Sided Transactions and Lending: A Reinforcement Learning Framework</title>
+    <updated>2024-08-09T23:36:58Z</updated>
+    <link href="https://arxiv.org/abs/2408.05382v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.05382v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a Reinforcement Learning (RL)-based portfolio management model tailored for high-risk environments, addressing the limitations of traditional RL models and exploiting market opportunities through two-sided transactions and lending. Our approach integrates a new environmental formulation with a Profit and Loss (PnL)-based reward function, enhancing the RL agent's ability in downside risk management and capital optimization. We implemented the model using the Soft Actor-Critic (SAC) agent with a Convolutional Neural Network with Multi-Head Attention (CNN-MHA). This setup effectively manages a diversified 12-crypto asset portfolio in the Binance perpetual futures market, leveraging USDT for both granting and receiving loans and rebalancing every 4 hours, utilizing market data from the preceding 48 hours. Tested over two 16-month periods of varying market volatility, the model significantly outperformed benchmarks, particularly in high-volatility scenarios, achieving higher return-to-risk ratios and demonstrating robust profitability. These results confirm the model's effectiveness in leveraging market dynamics and managing risks in volatile environments like the cryptocurrency market.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-09T23:36:58Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Ali Habibnia</name>
+    </author>
+    <author>
+      <name>Mahdi Soltanzadeh</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/O0EEfsjEK2PcSMtT7DSJJvu/uvg</id>
+  <title>arXiv Query: search_query=&amp;id_list=2506.08573v1&amp;start=0&amp;max_results=1</title>
+  <updated>2026-10-20T14:58:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=1&amp;id_list=2506.08573v1" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.08573v1</id>
+    <title>Designing funding rates for perpetual futures in cryptocurrency markets</title>
+    <updated>2025-06-10T08:42:32Z</updated>
+    <link href="https://arxiv.org/abs/2506.08573v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.08573v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In cryptocurrency markets, a key challenge for perpetual future issuers is maintaining alignment between the perpetual future price and target value. This study addresses this challenge by exploring the relationship between funding rates and perpetual future prices. Our results demonstrate that by appropriately designing funding rates, the perpetual future price can remain aligned with the target value. We develop replicating portfolios for perpetual futures, offering issuers an effective method to hedge their positions. Additionally, we provide path-dependent funding rates as a practical alternative and investigate the difference between the original and path-dependent funding rates. To achieve these results, our study employs path-dependent infinite-horizon BSDEs in conjunction with arbitrage pricing theory. Our main results are obtained by establishing the existence and uniqueness of solutions to these BSDEs and analyzing the large-time behavior of these solutions.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-10T08:42:32Z</published>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Jaehyun Kim</name>
+    </author>
+    <author>
+      <name>Hyungbin Park</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,20 @@
+# Installed as /etc/sudoers.d/schwarma (root 0440) and checked with visudo -c. The runner reaches schwarma-llm only
+# through these exact commands, one per role and window, without a password and without setting any environment. The
+# window picks the paper cutoff schwarma-ask hands the paper server; a new window adds its own lines. fixture-2026 is
+# the fixture window that part F's campaigns run on, in the schwarma_fixture database.
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.drafter window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.planner window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.reporter window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.drafter window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.planner window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.reporter window-1
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.drafter fixture-2026
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.planner fixture-2026
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask openai.reporter fixture-2026
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.drafter fixture-2026
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.planner fixture-2026
+schwarma-explore ALL=(schwarma-llm) NOPASSWD: /usr/local/bin/schwarma-ask anthropic.reporter fixture-2026
+# The review-pause check runs candidate code as schwarma-verify, one line per module of the restricted verification
+# mode. schwarma-verify itself has no rule here and no ledger role, and the check's unit gives it no network.
+schwarma-explore ALL=(schwarma-verify) NOPASSWD: /usr/local/bin/schwarma-verify swarms.trading.block_lookahead
+schwarma-explore ALL=(schwarma-verify) NOPASSWD: /usr/local/bin/schwarma-verify swarms.trading.run_summary

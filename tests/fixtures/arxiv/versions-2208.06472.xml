@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Swei8yfqKnB2PKJ21TXkJaq6rEk</id>
+  <title>arXiv Query: search_query=&amp;id_list=2208.06472v1&amp;start=0&amp;max_results=1</title>
+  <updated>2026-10-20T14:58:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=1&amp;id_list=2208.06472v1" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2208.06472v1</id>
+    <title>Perpetual Contract NFT as Collateral for DeFi Composability</title>
+    <updated>2022-08-09T02:57:35Z</updated>
+    <link href="https://arxiv.org/abs/2208.06472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.06472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ethereum and its standardized token interface have formed decentralized finance (DeFi), an open financial system based on blockchain smart contracts. The DeFi ecosystem has become richer with the introduction of DeFi composability projects, such as Lido finance and Curve finance. DeFi composability denotes the concatenation of DeFi services in which each DeFi service locks assets as collateral and gives another asset as liquidity of locked assets to providers. Providers use the tokens given for other concatenated DeFi services, such as lending, decentralized exchanges (DEXs), and derivatives. The DeFi ecosystem uses ERC-20 tokens which can represent the value of an asset. ERC-721 non-fungible tokens (NFTs) are not widely adopted in DeFi, since they represent rights to an asset and are not considered appropriate for valuation. In this paper, we propose a new concept, perpetual contract NFT, which exploits perpetual future contracts in the cryptocurrency derivatives market. Unlike futures contracts in a traditional derivatives market, in the cryptocurrency derivatives market, most futures contracts are perpetual. In addition, the value of futures contract is backed by collateral. Therefore, if we mint the rights to perpetual contracts as NFT, we can use the perpetual contract NFT as collateral for DeFi composability. To validate our proposal and its profitability, we experiment with the position NFT of Uniswap v3. Through validation, we show that our concept works in real-world scenarios.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-09T02:57:35Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <arxiv:journal_ref>IEEE Access, Early Access, 2022</arxiv:journal_ref>
+    <author>
+      <name>HyoungSung Kim</name>
+    </author>
+    <author>
+      <name>Hyun-Sik Kim</name>
+    </author>
+    <author>
+      <name>Yong-Suk Park</name>
+    </author>
+    <arxiv:doi>10.1109/ACCESS.2022.3225884</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ACCESS.2022.3225884" title="doi"/>
+  </entry>
+</feed>

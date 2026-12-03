@@ -1,0 +1,42 @@
+{
+  "purpose": "Lifecycle acceptance fixture. Quote volumes and prices are synthetic; no market returns are present.",
+  "sources_checked_on": "2026-10-09",
+  "records": [
+    {
+      "symbol": "LUNAUSDT",
+      "instrument_id": "binance-luna-original-2021",
+      "base_asset": "LUNA",
+      "quote_asset": "USDT",
+      "margin_asset": "USDT",
+      "contract_type": "PERPETUAL",
+      "underlying_type": "COIN",
+      "listed_at": "2021-01-28T07:00:00Z",
+      "delisted_at": "2022-05-12T15:30:00Z",
+      "multiplier": 1
+    },
+    {
+      "symbol": "FTTUSDT",
+      "instrument_id": "synthetic-ftt-listing-verified-stop-2022",
+      "base_asset": "FTT",
+      "quote_asset": "USDT",
+      "margin_asset": "USDT",
+      "contract_type": "PERPETUAL",
+      "underlying_type": "COIN",
+      "listed_at": "2022-04-01T00:00:00Z",
+      "delisted_at": "2022-11-14T04:00:00Z",
+      "multiplier": 1
+    }
+  ],
+  "provenance": {
+    "LUNAUSDT": {
+      "listed_at": "https://www.binance.com/en/support/announcement/detail/c83d9f0b88dd49f880b132e5102e0d03",
+      "delisted_at": "https://www.binance.com/en/support/announcement/detail/ef3ce76d5c2d45ee9b6dc3f281cde744",
+      "settlement_price": "Unavailable. The announcement verifies the time only."
+    },
+    "FTTUSDT": {
+      "listed_at": "SYNTHETIC: listing announcement could not be verified. This timestamp is only a test setup and must never seed a research window.",
+      "delisted_at": "https://www.binance.com/en/support/announcement/detail/3b4c7c08479b48d48189191e37a7adca",
+      "settlement_price": "Unavailable. The announcement verifies the time only."
+    }
+  }
+}

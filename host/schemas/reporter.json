@@ -1,0 +1,13 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "1 to 3000 characters."
+    }
+  },
+  "required": [
+    "text"
+  ],
+  "type": "object"
+}

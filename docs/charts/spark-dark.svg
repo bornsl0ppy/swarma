@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The strongest finalist, before and after its sealed year</title>
+<desc id="description">Line chart. The spark strategy climbs to +100.6% over the 2020-2025 search period, then loses 20.1 points in the sealed holdout year to end at +80.4%.</desc>
+<rect width="760" height="360" rx="8" fill="#1a1a19"/>
+<text x="24.0" y="34.0" font-size="17" font-weight="600" fill="#f0efec" text-anchor="start">The strongest finalist, before and after its sealed year</text>
+<text x="24.0" y="56.0" font-size="13" font-weight="400" fill="#c3c2b7" text-anchor="start">Spark: cumulative return on a fixed stake, by month, with fills at funding times taken 60 s late</text>
+<rect x="520.6" y="84" width="79.4" height="220" fill="#242423"/>
+<text x="560.3" y="100.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="middle">Sealed</text>
+<text x="560.3" y="115.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="middle">holdout</text>
+<line x1="64.0" y1="304.0" x2="600.0" y2="304.0" stroke="#383835" stroke-width="1"/>
+<text x="54.0" y="308.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">0%</text>
+<line x1="64.0" y1="260.0" x2="600.0" y2="260.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="54.0" y="264.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">25%</text>
+<line x1="64.0" y1="216.0" x2="600.0" y2="216.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="54.0" y="220.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">50%</text>
+<line x1="64.0" y1="172.0" x2="600.0" y2="172.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="54.0" y="176.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">75%</text>
+<line x1="64.0" y1="128.0" x2="600.0" y2="128.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="54.0" y="132.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">100%</text>
+<line x1="64.0" y1="84.0" x2="600.0" y2="84.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="54.0" y="88.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end" style="font-variant-numeric: tabular-nums">125%</text>
+<text x="64.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2020</text>
+<text x="143.6" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2021</text>
+<text x="223.0" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2022</text>
+<text x="302.3" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2023</text>
+<text x="381.7" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2024</text>
+<text x="461.3" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2025</text>
+<text x="540.6" y="326.0" font-size="12" font-weight="400" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2026</text>
+<path d="M64.0,304.0 L70.7,304.0 L77.0,304.0 L83.8,302.5 L90.3,295.5 L97.1,298.0 L103.6,296.4 L110.3,287.0 L117.1,273.1 L123.6,268.6 L130.3,269.5 L136.8,257.7 L143.6,238.1 L150.3,217.7 L156.4,204.6 L163.2,193.9 L169.7,185.7 L176.4,188.5 L182.9,186.0 L189.7,172.5 L196.4,169.0 L202.9,164.4 L209.7,168.6 L216.2,171.7 L223.0,177.4 L229.7,176.1 L235.8,175.1 L242.5,165.4 L249.0,164.4 L255.8,164.0 L262.3,162.0 L269.0,166.1 L275.8,162.7 L282.3,164.1 L289.1,167.7 L295.6,169.6 L302.3,166.9 L309.1,160.2 L315.1,162.6 L321.9,163.3 L328.4,164.1 L335.2,160.6 L341.7,161.4 L348.4,161.0 L355.2,157.5 L361.7,156.9 L368.4,153.1 L374.9,160.1 L381.7,160.0 L388.4,159.2 L394.7,154.6 L401.5,154.9 L408.0,153.0 L414.7,153.6 L421.3,160.2 L428.0,156.2 L434.7,156.7 L441.3,154.9 L448.0,157.8 L454.5,140.3 L461.3,135.9 L468.0,136.4 L474.1,140.2 L480.8,139.8 L487.4,144.1 L494.1,142.2 L500.6,136.1 L507.4,135.1 L514.1,129.4 L520.6,127.0 L527.4,130.4 L533.9,127.3 L540.6,127.6 L547.4,121.4 L553.5,126.2 L560.2,128.8 L566.7,137.7 L573.5,144.2 L580.0,147.1 L586.7,149.9 L593.5,157.5 L600.0,162.4" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520.6" cy="127.0" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="600.0" cy="162.4" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<text x="510.6" y="115.0" font-size="13" font-weight="600" fill="#f0efec" text-anchor="end">+100.6% by Sep 2025</text>
+<text x="612.0" y="167.4" font-size="13" font-weight="600" fill="#f0efec" text-anchor="start">+80.4%</text>
+<text x="612.0" y="185.4" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">-20.1% in the</text>
+<text x="612.0" y="201.4" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">sealed year</text>
+</svg>

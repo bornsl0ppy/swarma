@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/lxS7z/xY+DunXEGjdpqDsSsN0aE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2402.03953v1,2402.03953v2,2402.03953v3,2402.03953v4&amp;start=0&amp;max_results=4</title>
+  <updated>2026-10-20T14:58:26Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=4&amp;id_list=2402.03953v1,2402.03953v2,2402.03953v3,2402.03953v4" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>4</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03953v1</id>
+    <title>Perpetual Future Contracts in Centralized and Decentralized Exchanges: Mechanism and Traders' Behavior</title>
+    <updated>2024-02-06T12:26:21Z</updated>
+    <link href="https://arxiv.org/abs/2402.03953v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03953v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a groundbreaking Systematization of Knowledge (SoK) initiative, focusing on an in-depth exploration of the dynamics and behavior of traders on perpetual future contracts across both centralized exchanges (CEXs), and decentralized exchanges (DEXs). We have refined the existing model for investigating traders' behavior in reaction to price volatility to create a new analytical framework specifically for these contract platforms, while also highlighting the role of blockchain technology in their application. Our research includes a comparative analysis of historical data from CEXs and a more extensive examination of complete transactional data on DEXs. On DEX of Virtual Automated Market Making (VAMM) Model, open interest on short and long positions exert effect on price volatility in opposite direction, attributable to VAMM's price formation mechanism. In the DEXs with Oracle Pricing Model, we observed a distinct asymmetry in trader behavior between buyers and sellers. Such asymmetry might stem from uninformed traders reacting more strongly to positive news than to negative, leading to a tendency to accumulate long positions. This study sheds light on the potential risks and advantages of using perpetual future contracts within the DeFi space while provides mathematical basis and empirical insights based on which future theoretical works can be configurated, offering crucial insights into the rapidly evolving world of blockchain-based financial instruments.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T12:26:21Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Erdong Chen</name>
+    </author>
+    <author>
+      <name>Mengzhong Ma</name>
+    </author>
+    <author>
+      <name>Zixin Nie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03953v3</id>
+    <title>Perpetual Future Contracts in Centralized and Decentralized Exchanges: Mechanism and Traders' Behavior</title>
+    <updated>2024-02-15T06:54:37Z</updated>
+    <link href="https://arxiv.org/abs/2402.03953v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03953v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a groundbreaking Systematization of Knowledge (SoK) initiative, focusing on an in-depth exploration of the dynamics and behavior of traders on perpetual future contracts across both centralized exchanges (CEXs) and decentralized exchanges (DEXs). We summarize the features of CEXs and DEXs and propose 4 exchange models that govern the operations of exchanges in different type, allowing for the classification of any exchange into one of these predefined models. Our research also includes an empirical analysis of traders' behavior in exchanges of the 4 types of models. On DEX of Virtual Automated Market Making (VAMM) Model, open interest on short and long positions exert effect on price volatility in opposite direction, attributable to VAMM's price formation mechanism. In the DEXs with Oracle Pricing Model, we observed a distinct asymmetry in trader behavior between buyers and sellers. Such asymmetry might stem from uninformed traders reacting more strongly to positive news than to negative, leading to a tendency to accumulate long positions. This study sheds light on the potential risks and advantages of using perpetual future contracts within the DeFi space while provides mathematical basis and empirical insights based on which future theoretical works can be configurated, offering crucial insights into the rapidly evolving world of blockchain-based financial instruments.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T12:26:21Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Erdong Chen</name>
+    </author>
+    <author>
+      <name>Mengzhong Ma</name>
+    </author>
+    <author>
+      <name>Zixin Nie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03953v4</id>
+    <title>Exploring the Impact: How Decentralized Exchange Designs Shape Traders' Behavior on Perpetual Future Contracts</title>
+    <updated>2024-04-25T05:36:28Z</updated>
+    <link href="https://arxiv.org/abs/2402.03953v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03953v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we analyze traders' behavior within both centralized exchanges (CEXs) and decentralized exchanges (DEXs), focusing on the volatility of Bitcoin prices and the trading activity of investors engaged in perpetual future contracts. We categorize the architecture of perpetual future exchanges into three distinct models, each exhibiting unique patterns of trader behavior in relation to trading volume, open interest, liquidation, and leverage. Our detailed examination of DEXs, especially those utilizing the Virtual Automated Market Making (VAMM) Model, uncovers a differential impact of open interest on long versus short positions. In exchanges which operate under the Oracle Pricing Model, we find that traders primarily act as price takers, with their trading actions reflecting direct responses to price movements of the underlying assets. Furthermore, our research highlights a significant propensity among less informed traders to overreact to positive news, as demonstrated by an increase in long positions. This study contributes to the understanding of market dynamics in digital asset exchanges, offering insights into the behavioral finance for future innovation of decentralized finance.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T12:26:21Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Erdong Chen</name>
+    </author>
+    <author>
+      <name>Mengzhong Ma</name>
+    </author>
+    <author>
+      <name>Zixin Nie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03953v2</id>
+    <title>Perpetual Future Contracts in Centralized and Decentralized Exchanges: Mechanism and Traders' Behavior</title>
+    <updated>2024-02-14T07:45:15Z</updated>
+    <link href="https://arxiv.org/abs/2402.03953v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03953v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a groundbreaking Systematization of Knowledge (SoK) initiative, focusing on an in-depth exploration of the dynamics and behavior of traders on perpetual future contracts across both centralized exchanges (CEXs) and decentralized exchanges (DEXs). We summarize the features of CEXs and DEXs and propose 4 exchange models that govern the operations of exchanges in different type, allowing for the classification of any exchange into one of these predefined models Our research also includes an empirical analysis of traders behavior in exchanges of the 4 types of models. On DEX of Virtual Automated Market Making (VAMM) Model, open interest on short and long positions exert effect on price volatility in opposite direction, attributable to VAMM's price formation mechanism. In the DEXs with Oracle Pricing Model, we observed a distinct asymmetry in trader behavior between buyers and sellers. Such asymmetry might stem from uninformed traders reacting more strongly to positive news than to negative, leading to a tendency to accumulate long positions. This study sheds light on the potential risks and advantages of using perpetual future contracts within the DeFi space while provides mathematical basis and empirical insights based on which future theoretical works can be configurated, offering crucial insights into the rapidly evolving world of blockchain-based financial instruments.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T12:26:21Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Erdong Chen</name>
+    </author>
+    <author>
+      <name>Mengzhong Ma</name>
+    </author>
+    <author>
+      <name>Zixin Nie</name>
+    </author>
+  </entry>
+</feed>

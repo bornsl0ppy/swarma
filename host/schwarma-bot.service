@@ -1,0 +1,24 @@
+[Unit]
+Description=Send the schwarma ledger's Telegram messages and answer the operator's commands
+Wants=network-online.target
+After=network-online.target postgresql@18-schwarma.service
+StartLimitIntervalSec=1h
+StartLimitBurst=10
+OnFailure=schwarma-alert@%n.service
+
+[Service]
+Type=simple
+User=schwarma-bot
+WorkingDirectory=/opt/schwarma
+EnvironmentFile=/etc/schwarma/bot.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/schwarma/.venv/bin/python -m operator_bot --window window-1
+StateDirectory=schwarma-bot
+StateDirectoryMode=0700
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=78
+Slice=schwarma.slice
+
+[Install]
+WantedBy=multi-user.target

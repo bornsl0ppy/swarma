@@ -1,0 +1,8 @@
+[Unit]
+Description=Pull the newest schwarma ledger dump from the ledger host
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/lib/schwarma/pull-ledger-dump.sh
+Restart=on-failure
+RestartSec=1h

@@ -1,0 +1,138 @@
+{
+  "schema_version": 7,
+  "search_days": 2100,
+  "holdout_days": 365,
+  "forward_days": 2190,
+  "eligible_coins_growth_days": 3560,
+  "campaigns_per_window": 10,
+  "shapes": {
+    "batches-20-variations-9": {
+      "batches_per_campaign": 20,
+      "variations_per_batch": 9,
+      "calibration_seed": 3600000,
+      "validation_seed": 3610000,
+      "discovery_seed": 3620000
+    },
+    "batches-1-variations-5": {
+      "batches_per_campaign": 1,
+      "variations_per_batch": 5,
+      "calibration_seed": 3900000,
+      "validation_seed": 3910000,
+      "discovery_seed": 3920000
+    },
+    "batches-5-variations-5": {
+      "batches_per_campaign": 5,
+      "variations_per_batch": 5,
+      "calibration_seed": 4200000,
+      "validation_seed": 4210000,
+      "discovery_seed": 4220000
+    },
+    "batches-1-20-variations-5-or-9": {
+      "batches_per_campaign": {
+        "between": [
+          1,
+          20
+        ]
+      },
+      "variations_per_batch": {
+        "one_of": [
+          5,
+          9
+        ]
+      },
+      "calibration_seed": 4500000,
+      "validation_seed": 4510000,
+      "discovery_seed": 4520000
+    }
+  },
+  "trailing_policies": [
+    730,
+    365
+  ],
+  "prior_trials": 1054,
+  "prior_trial_sources": {
+    "june": 654,
+    "original_codex": 200,
+    "dry_run_rescores": 200
+  },
+  "calibration_windows": 1024,
+  "validation_windows": 1024,
+  "discovery_windows": 64,
+  "forward_records": 8192,
+  "calibration_forward_seed": 4800000,
+  "validation_forward_seed": 4810000,
+  "discovery_forward_seed": 4820000,
+  "seed_rule": "each shape's windows use consecutive seeds from its declared seed per phase, and each phase's forward records from the phase's forward seed, plus 100000 times the scenario index; every range is disjoint from the others, from the schema 1, 3, 4, 5 and 6 runs' seeds, all of which lie below 3300000, and from the unrecorded pilot's seeds, which lie at 9000000 and above; a drawn shape draws each campaign's batch and variation counts from its window's own seed, apart from its market and strategy shocks; forward records are shared by every shape of their phase",
+  "planted_annual_alpha_sharpe": 2.5,
+  "annual_full_size_volatility": 1.0,
+  "loss_denominator": "each candidate's annualized raw search-period volatility, frozen before holdout; allocations expressed in one such full-size annual volatility unit",
+  "loss_measure": "sum of positive candidate terminal losses, with gains never offsetting other candidates' losses",
+  "forward_record": "one null run per seed: a synthetic market, common, hypothesis and variation shocks mixed as in the pipeline, plus the reference exposure; exposures fitted and the risk unit measured on the search period; the sizing rule follows the forward period after the holdout; the record's loss is its positive terminal loss in risk units",
+  "forward_horizon": "six forward years from the holdout end: every candidate still sized at its three-year retirement check is followed for three more years, and the targets hold over the whole six",
+  "sleeve_fraction": 0.0,
+  "sleeve_scope": "excludes fixed-dollar live sleeve: conversion to a full-size volatility unit requires the operator's full-size capital budget",
+  "targets": {
+    "any_null_full_size": 0.05,
+    "mean_null_loss": 0.05,
+    "null_loss_quantile": 0.25
+  },
+  "uncertainty": "Wilson score upper at z for proportions. Mean null loss is the expected number of nulls admitted per window times the expected loss of an admitted null. The first is bounded by forward_slots times the Wilson upper of the per-window admitted share of slots; the second is the forward records' mean loss plus z sample standard errors; the bound is the product of both uppers. The 1-in-20 loss upper is zero when the Wilson upper of any null being admitted is below one minus the declared quantile probability, otherwise the exact binomial order-statistic upper at Phi(z). z and the quantile come from the window protocol settings.",
+  "split_check": "per scenario and bound, the direct mean window loss minus the split estimate must not exceed z standard errors, combining per-window direct minus split terms with the forward records' mean uncertainty; failing it fails the scenario's targets",
+  "calibration_rule": "calibration sizes every window under both trailing records, 730 then 365 days, at the window settings' 95% bound, with retirement on the whole-record bound at 1095 days and the negative-alpha drop at 365, across every shape and scenario, and selects the first record that passes all of them; validation and discovery run only the selected record, on their own seeds; with no record selected nothing runs after calibration and allocation stays off",
+  "finite_campaign_scope": "10 campaigns per window in each of four shapes: 20 batches of 9 variations, the full shape at 1,800 trials beyond the prior trials; 1 batch of 5 (50) and 5 batches of 5 (250), the early-ending shapes; and per campaign 1 to 20 batches of 5 or 9 variations drawn uniformly (50 to 1,800); chaining beyond them is outside this finite scenario",
+  "scenarios": [
+    {
+      "name": "reference",
+      "tail_degrees": 3.0,
+      "serial_correlation": 0.0
+    },
+    {
+      "name": "persistent",
+      "tail_degrees": 3.0,
+      "serial_correlation": 0.8
+    },
+    {
+      "name": "heavier_tails",
+      "tail_degrees": 2.5,
+      "serial_correlation": 0.0
+    }
+  ],
+  "garch": {
+    "alpha": 0.05,
+    "beta": 0.9
+  },
+  "coin_pair_correlation": 0.6,
+  "within_hypothesis_correlation": 0.9,
+  "eligible_coins_start": 20,
+  "eligible_coins_end": 100,
+  "daily_round_trip_turnover": 0.15,
+  "daily_coin_volatility": 0.02,
+  "coin_return_lower_bound": -0.95,
+  "strategy_common_correlation": 0.15,
+  "reference_exposure": [
+    0.5,
+    0.2,
+    0.1
+  ],
+  "start_date": "2020-01-01",
+  "monthly_review": "Timing comes from frozen window settings; a review observes only elapsed daily closes and changes exposure for the following day.",
+  "garch_burn_in_days": 365,
+  "statistic_conventions": {
+    "standard_deviation": "sample standard deviation, ddof=1",
+    "moments": "population central skewness and Pearson kurtosis",
+    "effective_sample": "least-squares AR(1) on the centered series with the coefficient capped at +-0.97, Bartlett Newey-West on its residuals with floor(4(T/100)^(2/9)) lags divided by the residual count, recolored by 1/(1-rho)^2; n_eff is the centered sum of squares over that long-run variance",
+    "single_trial_luck": "zero for N=1",
+    "degeneracy": "invalid or nonpositive variance or n_eff<=1 fails G1 and receives no forward size",
+    "drawdown": "initial peak zero; forward checks from day2; equality tolerance relative1e-12 and absolute0",
+    "momentum_ranking": "Lookback and lag come from frozen window settings; ranking uses completed daily closes before rebalancing.",
+    "pbo": "The frozen block count determines contiguous numpy.array_split blocks; selection-half fit freezes exposures on the held half; lexical selection ties and worst held-rank ties.",
+    "consistency": "G3 counts only calendar half-years that lie entirely inside the search period",
+    "retirement": "on the retirement day a record whose whole-record bound is at or below zero is never sized again",
+    "near_copies": "selection and slot admission share the correlation and admission functions: Pearson correlation of dated search-period alphas over at least 365 shared days, above 0.7 a near-copy"
+  },
+  "simulation_scope": "synthetic daily strategy P&L after base funding and fees, with fixed reference exposure and correlated hypothesis and variation shocks; coin P&L allocated equally over currently eligible coins; does not establish that any real strategy earns its planted edge",
+  "edge_decay": "none",
+  "holdout_kill_switch": false,
+  "holdout_overlap": "worst case of research models that remember the holdout: every candidate read on the holdout passes the kill switch, its holdout checks are still recorded, and forward slots and sizing are unchanged",
+  "eligible_universe": "the eligible universe grows from 20 to 100 coins over the 3,560 days every earlier run simulated and holds at 100 after, so the longer forward horizon leaves the search period and the holdout as they were"
+}

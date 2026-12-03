@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gN/CPkRCl7VuwymB9qnrOZ46T4U</id>
+  <title>arXiv Query: search_query=(abs:"perpetual futures") AND submittedDate:"190001010000 TO 202509302359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-10-20T14:57:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22perpetual+futures%22+AND+submittedDate:%22190001010000+TO+202509302359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>9</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v7</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2026-09-17T17:23:23Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are the most popular cryptocurrency derivatives. Perpetuals offer leveraged exposure to their underlying without rollover or direct ownership. Unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price. To minimize the gap between perpetual and spot prices, long investors periodically pay shorts a funding rate proportional to this difference. We derive no-arbitrage prices for perpetual futures in frictionless markets and bounds in markets with trading costs. Empirically, deviations from these prices in crypto are larger than in traditional currency markets, comove across currencies, and diminish over time. An implied arbitrage strategy yields high Sharpe ratios.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11771v2</id>
+    <title>Perpetual Futures Pricing</title>
+    <updated>2024-09-04T09:59:43Z</updated>
+    <link href="https://arxiv.org/abs/2310.11771v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11771v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are contracts without expiration date in which the anchoring of the futures price to the spot price is ensured by periodic funding payments from long to short. We derive explicit expressions for the no-arbitrage price of various perpetual contracts, including linear, inverse, and quantos futures in both discrete and continuous-time. In particular, we show that the futures price is given by the risk-neutral expectation of the spot sampled at a random time that reflects the intensity of the price anchoring. Furthermore, we identify funding specifications that guarantee the coincidence of futures and spot prices, and show that for such specifications perpetual futures contracts can be replicated by dynamic trading in primitive securities.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-18T07:57:37Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Damien Ackerer</name>
+    </author>
+    <author>
+      <name>Julien Hugonnier</name>
+    </author>
+    <author>
+      <name>Urban Jermann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.09404v1</id>
+    <title>Agent-Based Simulation of a Perpetual Futures Market</title>
+    <updated>2025-01-16T09:19:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.09404v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.09404v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>I introduce an agent-based model of a Perpetual Futures market with heterogeneous agents trading via a central limit order book. Perpetual Futures (henceforth Perps) are financial derivatives introduced by the economist Robert Shiller, designed to peg their price to that of the underlying Spot market. This paper extends the limit order book model of Chiarella et al. (2002) by taking their agent and orderbook parameters, designed for a simple stock exchange, and applying it to the more complex environment of a Perp market with long and short traders who exhibit both positional and basis-trading behaviors. I find that despite the simplicity of the agent behavior, the simulation is able to reproduce the most salient feature of a Perp market, the pegging of the Perp price to the underlying Spot price. In contrast to fundamental simulations of stock markets which aim to reproduce empirically observed stylized facts such as the leptokurtosis and heteroscedasticity of returns, volatility clustering and others, in derivatives markets many of these features are provided exogenously by the underlying Spot price signal. This is especially true of Perps since the derivative is designed to mimic the price of the Spot market. Therefore, this paper will focus exclusively on analyzing how market and agent parameters such as order lifetime, trading horizon and spread affect the premiums at which Perps trade with respect to the underlying Spot market. I show that this simulation provides a simple and robust environment for exploring the dynamics of Perpetual Futures markets and their microstructure in this regard. Lastly, I explore the ability of the model to reproduce the effects of biasing long traders to trade positionally and short traders to basis-trade, which was the original intention behind the market design, and is a tendency observed empirically in real Perp markets.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-16T09:19:08Z</published>
+    <arxiv:comment>37 pages, 11 figures, Minerva University Master of Science in Decision Analysis (MDA) Thesis</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Ramshreyas Rao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.08573v1</id>
+    <title>Designing funding rates for perpetual futures in cryptocurrency markets</title>
+    <updated>2025-06-10T08:42:32Z</updated>
+    <link href="https://arxiv.org/abs/2506.08573v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.08573v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In cryptocurrency markets, a key challenge for perpetual future issuers is maintaining alignment between the perpetual future price and target value. This study addresses this challenge by exploring the relationship between funding rates and perpetual future prices. Our results demonstrate that by appropriately designing funding rates, the perpetual future price can remain aligned with the target value. We develop replicating portfolios for perpetual futures, offering issuers an effective method to hedge their positions. Additionally, we provide path-dependent funding rates as a practical alternative and investigate the difference between the original and path-dependent funding rates. To achieve these results, our study employs path-dependent infinite-horizon BSDEs in conjunction with arbitrage pricing theory. Our main results are obtained by establishing the existence and uniqueness of solutions to these BSDEs and analyzing the large-time behavior of these solutions.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-10T08:42:32Z</published>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Jaehyun Kim</name>
+    </author>
+    <author>
+      <name>Hyungbin Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06028v2</id>
+    <title>Perpetual Demand Lending Pools</title>
+    <updated>2025-05-26T17:52:37Z</updated>
+    <link href="https://arxiv.org/abs/2502.06028v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06028v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance. One of the main reasons for this is the high cost of capital for market makers and sophisticated traders in decentralized settings. Recently, numerous decentralized finance protocols have been used to improve borrowing costs for perpetual futures traders. We formalize this class of mechanisms utilized by protocols such as Jupiter, Hyperliquid, and GMX, which we term~\emph{Perpetual Demand Lending Pools} (PDLPs). We then formalize a general target weight mechanism that generalizes what GMX and Jupiter are using in practice. We explicitly describe pool arbitrage and expected payoffs for arbitrageurs and liquidity providers within these mechanisms. Using this framework, we show that under general conditions, PDLPs are easy to delta hedge, partially explaining the proliferation of live hedged PDLP strategies. Our results suggest directions to improve capital efficiency in PDLPs via dynamic parametrization.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T20:54:07Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Tarun Chitra</name>
+    </author>
+    <author>
+      <name>Theo Diamandis</name>
+    </author>
+    <author>
+      <name>Nathan Sheng</name>
+    </author>
+    <author>
+      <name>Luke Sterle</name>
+    </author>
+    <author>
+      <name>Kamil Yusubov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.05382v1</id>
+    <title>Optimizing Portfolio with Two-Sided Transactions and Lending: A Reinforcement Learning Framework</title>
+    <updated>2024-08-09T23:36:58Z</updated>
+    <link href="https://arxiv.org/abs/2408.05382v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.05382v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a Reinforcement Learning (RL)-based portfolio management model tailored for high-risk environments, addressing the limitations of traditional RL models and exploiting market opportunities through two-sided transactions and lending. Our approach integrates a new environmental formulation with a Profit and Loss (PnL)-based reward function, enhancing the RL agent's ability in downside risk management and capital optimization. We implemented the model using the Soft Actor-Critic (SAC) agent with a Convolutional Neural Network with Multi-Head Attention (CNN-MHA). This setup effectively manages a diversified 12-crypto asset portfolio in the Binance perpetual futures market, leveraging USDT for both granting and receiving loans and rebalancing every 4 hours, utilizing market data from the preceding 48 hours. Tested over two 16-month periods of varying market volatility, the model significantly outperformed benchmarks, particularly in high-volatility scenarios, achieving higher return-to-risk ratios and demonstrating robust profitability. These results confirm the model's effectiveness in leveraging market dynamics and managing risks in volatile environments like the cryptocurrency market.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-09T23:36:58Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Ali Habibnia</name>
+    </author>
+    <author>
+      <name>Mahdi Soltanzadeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03953v4</id>
+    <title>Exploring the Impact: How Decentralized Exchange Designs Shape Traders' Behavior on Perpetual Future Contracts</title>
+    <updated>2024-04-25T05:36:28Z</updated>
+    <link href="https://arxiv.org/abs/2402.03953v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03953v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we analyze traders' behavior within both centralized exchanges (CEXs) and decentralized exchanges (DEXs), focusing on the volatility of Bitcoin prices and the trading activity of investors engaged in perpetual future contracts. We categorize the architecture of perpetual future exchanges into three distinct models, each exhibiting unique patterns of trader behavior in relation to trading volume, open interest, liquidation, and leverage. Our detailed examination of DEXs, especially those utilizing the Virtual Automated Market Making (VAMM) Model, uncovers a differential impact of open interest on long versus short positions. In exchanges which operate under the Oracle Pricing Model, we find that traders primarily act as price takers, with their trading actions reflecting direct responses to price movements of the underlying assets. Furthermore, our research highlights a significant propensity among less informed traders to overreact to positive news, as demonstrated by an increase in long positions. This study contributes to the understanding of market dynamics in digital asset exchanges, offering insights into the behavioral finance for future innovation of decentralized finance.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T12:26:21Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Erdong Chen</name>
+    </author>
+    <author>
+      <name>Mengzhong Ma</name>
+    </author>
+    <author>
+      <name>Zixin Nie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1512.01730v1</id>
+    <title>Security Risks in Mechanical Engineering Industries</title>
+    <updated>2015-11-30T22:18:35Z</updated>
+    <link href="https://arxiv.org/abs/1512.01730v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1512.01730v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inherent in any organization are security risks and barriers that must be understood, analyzed, and minimized in order to prepare for and perpetuate future growth and return on investment within the business. Likewise, company leaders must determine the security health of the organization and routinely review the potential threats that are ever changing in this new global economy. Once these risks are outlined, the cost and potential damage must be weighed before action is implemented. This paper will address the modern problems of securing information technology (IT) of a mechanical engineering enterprise, which can be applied to other modern industries.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-30T22:18:35Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Karen Benson</name>
+    </author>
+    <author>
+      <name>Shawon Rahman</name>
+    </author>
+    <arxiv:doi>10.5121/ijcses.2011.2306</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/ijcses.2011.2306" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.06472v1</id>
+    <title>Perpetual Contract NFT as Collateral for DeFi Composability</title>
+    <updated>2022-08-09T02:57:35Z</updated>
+    <link href="https://arxiv.org/abs/2208.06472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.06472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ethereum and its standardized token interface have formed decentralized finance (DeFi), an open financial system based on blockchain smart contracts. The DeFi ecosystem has become richer with the introduction of DeFi composability projects, such as Lido finance and Curve finance. DeFi composability denotes the concatenation of DeFi services in which each DeFi service locks assets as collateral and gives another asset as liquidity of locked assets to providers. Providers use the tokens given for other concatenated DeFi services, such as lending, decentralized exchanges (DEXs), and derivatives. The DeFi ecosystem uses ERC-20 tokens which can represent the value of an asset. ERC-721 non-fungible tokens (NFTs) are not widely adopted in DeFi, since they represent rights to an asset and are not considered appropriate for valuation. In this paper, we propose a new concept, perpetual contract NFT, which exploits perpetual future contracts in the cryptocurrency derivatives market. Unlike futures contracts in a traditional derivatives market, in the cryptocurrency derivatives market, most futures contracts are perpetual. In addition, the value of futures contract is backed by collateral. Therefore, if we mint the rights to perpetual contracts as NFT, we can use the perpetual contract NFT as collateral for DeFi composability. To validate our proposal and its profitability, we experiment with the position NFT of Uniswap v3. Through validation, we show that our concept works in real-world scenarios.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-09T02:57:35Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <arxiv:journal_ref>IEEE Access, Early Access, 2022</arxiv:journal_ref>
+    <author>
+      <name>HyoungSung Kim</name>
+    </author>
+    <author>
+      <name>Hyun-Sik Kim</name>
+    </author>
+    <author>
+      <name>Yong-Suk Park</name>
+    </author>
+    <arxiv:doi>10.1109/ACCESS.2022.3225884</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ACCESS.2022.3225884" title="doi"/>
+  </entry>
+</feed>

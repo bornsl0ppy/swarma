@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5sKu9wqCeFq4A81QnGXHGz3NHHk</id>
+  <title>arXiv Query: search_query=&amp;id_list=2502.06028v1,2502.06028v2&amp;start=0&amp;max_results=2</title>
+  <updated>2026-10-20T14:58:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=2&amp;id_list=2502.06028v1,2502.06028v2" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06028v2</id>
+    <title>Perpetual Demand Lending Pools</title>
+    <updated>2025-05-26T17:52:37Z</updated>
+    <link href="https://arxiv.org/abs/2502.06028v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06028v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance. One of the main reasons for this is the high cost of capital for market makers and sophisticated traders in decentralized settings. Recently, numerous decentralized finance protocols have been used to improve borrowing costs for perpetual futures traders. We formalize this class of mechanisms utilized by protocols such as Jupiter, Hyperliquid, and GMX, which we term~\emph{Perpetual Demand Lending Pools} (PDLPs). We then formalize a general target weight mechanism that generalizes what GMX and Jupiter are using in practice. We explicitly describe pool arbitrage and expected payoffs for arbitrageurs and liquidity providers within these mechanisms. Using this framework, we show that under general conditions, PDLPs are easy to delta hedge, partially explaining the proliferation of live hedged PDLP strategies. Our results suggest directions to improve capital efficiency in PDLPs via dynamic parametrization.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T20:54:07Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Tarun Chitra</name>
+    </author>
+    <author>
+      <name>Theo Diamandis</name>
+    </author>
+    <author>
+      <name>Nathan Sheng</name>
+    </author>
+    <author>
+      <name>Luke Sterle</name>
+    </author>
+    <author>
+      <name>Kamil Yusubov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06028v1</id>
+    <title>Perpetual Demand Lending Pools</title>
+    <updated>2025-02-09T20:54:07Z</updated>
+    <link href="https://arxiv.org/abs/2502.06028v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06028v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance. One of the main reasons for this is the high cost of capital for market makers and sophisticated traders in decentralized settings. Recently, numerous decentralized finance protocols have been used to improve borrowing costs for perpetual futures traders. We formalize this class of mechanisms utilized by protocols such as Jupiter, Hyperliquid, and GMX, which we term~\emph{Perpetual Demand Lending Pools} (PDLPs). We then formalize a general target weight mechanism that generalizes what GMX and Jupiter are using in practice. We explicitly describe pool arbitrage and expected payoffs for arbitrageurs and liquidity providers within these mechanisms. Using this framework, we show that under general conditions, PDLPs are easy to delta hedge, partially explaining the proliferation of live hedged PDLP strategies. Our results suggest directions to improve capital efficiency in PDLPs via dynamic parametrization.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T20:54:07Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Tarun Chitra</name>
+    </author>
+    <author>
+      <name>Theo Diamandis</name>
+    </author>
+    <author>
+      <name>Nathan Sheng</name>
+    </author>
+    <author>
+      <name>Luke Sterle</name>
+    </author>
+    <author>
+      <name>Kamil Yusubov</name>
+    </author>
+  </entry>
+</feed>

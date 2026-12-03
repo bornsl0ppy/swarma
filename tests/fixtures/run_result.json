@@ -1,0 +1,130 @@
+{
+  "boundary_marks": [
+    {
+      "price": 105.0,
+      "time": "2024-06-30T00:00:00Z",
+      "trade_id": "carry-long"
+    },
+    {
+      "price": 120.0,
+      "time": "2024-07-03T00:00:00Z",
+      "trade_id": "carry-long"
+    }
+  ],
+  "coin_half_year_totals": [
+    {
+      "cost_notional": 0.0,
+      "funding_pnl": -0.001,
+      "gross_pnl": -0.02,
+      "half_year": "2024-H1",
+      "symbol": "ALPHAUSDT"
+    },
+    {
+      "cost_notional": 0.0,
+      "funding_pnl": 0.0002,
+      "gross_pnl": 0.08,
+      "half_year": "2024-H2",
+      "symbol": "ALPHAUSDT"
+    },
+    {
+      "cost_notional": 0.2,
+      "funding_pnl": 0.0,
+      "gross_pnl": -0.01,
+      "half_year": "2024-H1",
+      "symbol": "SQUEEZEUSDT"
+    },
+    {
+      "cost_notional": 0.39,
+      "funding_pnl": -0.0001,
+      "gross_pnl": -0.1899,
+      "half_year": "2024-H2",
+      "symbol": "SQUEEZEUSDT"
+    }
+  ],
+  "coins_per_entry_day": [
+    1
+  ],
+  "cost_legs": [
+    {
+      "kind": "entry",
+      "notional": 0.2,
+      "time": "2024-06-30T23:00:00Z",
+      "trade_id": "liquidated-short"
+    },
+    {
+      "kind": "exit",
+      "notional": 0.39,
+      "time": "2024-07-01T01:00:00Z",
+      "trade_id": "liquidated-short"
+    }
+  ],
+  "daily_pnl": [
+    {
+      "day": "2024-06-30",
+      "funding_pnl": -0.001,
+      "gross_pnl": -0.02,
+      "trade_id": "carry-long"
+    },
+    {
+      "day": "2024-07-01",
+      "funding_pnl": 0.0002,
+      "gross_pnl": 0.06,
+      "trade_id": "carry-long"
+    },
+    {
+      "day": "2024-07-02",
+      "funding_pnl": 0.0,
+      "gross_pnl": 0.02,
+      "trade_id": "carry-long"
+    },
+    {
+      "day": "2024-06-30",
+      "funding_pnl": 0.0,
+      "gross_pnl": -0.01,
+      "trade_id": "liquidated-short"
+    },
+    {
+      "day": "2024-07-01",
+      "funding_pnl": -0.0001,
+      "gross_pnl": -0.1899,
+      "trade_id": "liquidated-short"
+    }
+  ],
+  "eligible_coin_counts": [
+    40,
+    39,
+    40
+  ],
+  "end": "2024-07-03",
+  "entry_days": [
+    "2024-06-30"
+  ],
+  "flags": [],
+  "schema_version": 1,
+  "skipped_entries": [],
+  "start": "2024-06-30",
+  "trades": [
+    {
+      "entry_price": 100.0,
+      "entry_time": "2024-06-29T20:00:00Z",
+      "exit_price": null,
+      "exit_reason": null,
+      "exit_time": null,
+      "id": "carry-long",
+      "side": 1,
+      "stake": 0.4,
+      "symbol": "ALPHAUSDT"
+    },
+    {
+      "entry_price": 200.0,
+      "entry_time": "2024-06-30T23:00:00Z",
+      "exit_price": 390.0,
+      "exit_reason": "liquidation",
+      "exit_time": "2024-07-01T01:00:00Z",
+      "id": "liquidated-short",
+      "side": -1,
+      "stake": 0.2,
+      "symbol": "SQUEEZEUSDT"
+    }
+  ]
+}

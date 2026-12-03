@@ -1,0 +1,61 @@
+# The model configuration, installed as /etc/schwarma/roles.toml (root 0644) between campaigns and approved with
+# install-host.sh --approve-model-configuration. Knowledge cutoffs are the providers' published ones, as the last day
+# of their month; timeouts bound each call and are provisional until part F measures calls. On 2026-10-26 the operator
+# raised the OpenAI drafter and planner to max, the deepest single-model effort (ultra delegates to sub-agents, which the
+# isolation disables), and moved both reporters to the providers' flagship models at high.
+
+[roles."openai.drafter"]
+cli = "codex"
+model = "gpt-6-astra"
+reasoning_effort = "max"
+knowledge_cutoff = 2026-04-30
+schema = "/etc/schwarma/schemas/drafter.json"
+home = "/var/lib/schwarma-llm/codex"
+timeout_seconds = 3600
+
+[roles."openai.planner"]
+cli = "codex"
+model = "gpt-6-astra"
+reasoning_effort = "max"
+knowledge_cutoff = 2026-04-30
+schema = "/etc/schwarma/schemas/planner.json"
+home = "/var/lib/schwarma-llm/codex"
+timeout_seconds = 3600
+
+[roles."openai.reporter"]
+cli = "codex"
+model = "gpt-6-astra"
+reasoning_effort = "high"
+knowledge_cutoff = 2026-04-30
+schema = "/etc/schwarma/schemas/reporter.json"
+home = "/var/lib/schwarma-llm/codex"
+timeout_seconds = 1200
+
+# The operator chose Opus 5.5 at max effort for the Anthropic planner and drafter on 2026-10-20. Part F's first live
+# call confirms the pinned CLI accepts "max"; if it doesn't, the highest effort it accepts goes here instead.
+[roles."anthropic.drafter"]
+cli = "claude"
+model = "claude-opus-5-5"
+reasoning_effort = "max"
+knowledge_cutoff = 2026-06-30
+schema = "/etc/schwarma/schemas/drafter.json"
+home = "/var/lib/schwarma-llm/claude"
+timeout_seconds = 3600
+
+[roles."anthropic.planner"]
+cli = "claude"
+model = "claude-opus-5-5"
+reasoning_effort = "max"
+knowledge_cutoff = 2026-06-30
+schema = "/etc/schwarma/schemas/planner.json"
+home = "/var/lib/schwarma-llm/claude"
+timeout_seconds = 3600
+
+[roles."anthropic.reporter"]
+cli = "claude"
+model = "claude-opus-5-5"
+reasoning_effort = "high"
+knowledge_cutoff = 2026-06-30
+schema = "/etc/schwarma/schemas/reporter.json"
+home = "/var/lib/schwarma-llm/claude"
+timeout_seconds = 1200

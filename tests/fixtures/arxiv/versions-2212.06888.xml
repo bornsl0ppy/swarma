@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/A3DF+jSZCFXGRioQXrzjNZ8HGzM</id>
+  <title>arXiv Query: search_query=&amp;id_list=2212.06888v1,2212.06888v2,2212.06888v3,2212.06888v4,2212.06888v5,2212.06888v6,2212.06888v7&amp;start=0&amp;max_results=7</title>
+  <updated>2026-10-20T14:58:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=7&amp;id_list=2212.06888v1,2212.06888v2,2212.06888v3,2212.06888v4,2212.06888v5,2212.06888v6,2212.06888v7" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>7</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v7</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2026-09-17T17:23:23Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are the most popular cryptocurrency derivatives. Perpetuals offer leveraged exposure to their underlying without rollover or direct ownership. Unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price. To minimize the gap between perpetual and spot prices, long investors periodically pay shorts a funding rate proportional to this difference. We derive no-arbitrage prices for perpetual futures in frictionless markets and bounds in markets with trading costs. Empirically, deviations from these prices in crypto are larger than in traditional currency markets, comove across currencies, and diminish over time. An implied arbitrage strategy yields high Sharpe ratios.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v1</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2022-12-13T20:19:14Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures -- swap contracts that never expire -- are by far the most popular derivative traded in cryptocurrency markets, with more than $100 billion traded daily. Perpetuals provide investors with leveraged exposure to cryptocurrencies, which does not require rollover or direct cryptocurrency holding. To keep the gap between perpetual futures and spot prices small, long position holders periodically pay short position holders a funding rate proportional to this gap. The funding rate incentivizes trades that tend to narrow the futures-spot gap. But unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price of their underlying asset at any time, and familiar no-arbitrage prices for perpetuals are not available, as the contracts have no expiry date to enforce arbitrage. Here, using a weaker notion of random-maturity arbitrage, we derive no-arbitrage prices for perpetual futures in frictionless markets, and no-arbitrage bounds for markets with trading costs. These no-arbitrage prices provide a useful benchmark for perpetual futures and simultaneously prescribe a strategy to exploit divergence from these fundamental values. Empirically, we find that deviations of crypto perpetual futures from no-arbitrage prices are considerably larger than those documented in traditional currency markets. These deviations comove across cryptocurrencies, and diminish over time as crypto markets develop and become more efficient. A simple trading strategy generates large Sharpe ratios even for investors paying the highest trading costs on Binance, which is currently the largest crypto exchange by volume.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v2</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2023-01-31T17:32:15Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures -- swap contracts that never expire -- are by far the most popular derivative traded in cryptocurrency markets, with more than $100 billion traded daily. Perpetuals provide investors with leveraged exposure to cryptocurrencies, which does not require rollover or direct cryptocurrency holding. To keep the gap between perpetual futures and spot prices small, long position holders periodically pay short position holders a funding rate proportional to this gap. The funding rate incentivizes trades that tend to narrow the futures-spot gap. But unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price of their underlying asset at any time, and familiar no-arbitrage prices for perpetuals are not available, as the contracts have no expiry date to enforce arbitrage. Here, using a weaker notion of random-maturity arbitrage, we derive no-arbitrage prices for perpetual futures in frictionless markets, and no-arbitrage bounds for markets with trading costs. These no-arbitrage prices provide a useful benchmark for perpetual futures and simultaneously prescribe a strategy to exploit divergence from these fundamental values. Empirically, we find that deviations of crypto perpetual futures from no-arbitrage prices are considerably larger than those documented in traditional currency markets. These deviations comove across cryptocurrencies, and diminish over time as crypto markets develop and become more efficient. A simple trading strategy generates large Sharpe ratios even for investors paying the highest trading costs on Binance, which is currently the largest crypto exchange by volume.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v6</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2024-08-21T21:37:38Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures are the most popular cryptocurrency derivatives. Perpetuals offer leveraged exposure to their underlying without rollover or direct ownership. Unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price. To minimize the gap between perpetual and spot prices, long investors periodically pay shorts a funding rate proportional to this difference. We derive no-arbitrage prices for perpetual futures in frictionless markets and bounds in markets with trading costs. Empirically, deviations from these prices in crypto are larger than in traditional currency markets, comove across currencies, and diminish over time. An implied arbitrage strategy yields high Sharpe ratios.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v3</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2023-04-12T00:05:26Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures -- swap contracts that never expire -- are the most popular derivative traded in cryptocurrency markets, with more than \$100 billion traded daily. Perpetuals provide investors with leveraged exposure to cryptocurrencies, which does not require rollover or direct cryptocurrency holding. To keep the gap between perpetual futures and spot prices small, long position holders periodically pay short position holders a funding rate proportional to this gap. The funding rate incentivizes trades that tend to narrow the futures-spot gap. But unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price of their underlying asset at any time, and familiar no-arbitrage prices for perpetuals are not available, as the contracts have no expiry date to enforce arbitrage. Here, using a weaker notion of random-maturity arbitrage, we derive no-arbitrage prices for perpetual futures in frictionless markets and no-arbitrage bounds for markets with trading costs. These no-arbitrage prices provide a valuable benchmark for perpetual futures and simultaneously prescribe a strategy to exploit divergence from these fundamental values. Empirically, we find that deviations of crypto perpetual futures from no-arbitrage prices are considerably larger than those documented in traditional currency markets. These deviations comove across cryptocurrencies and diminish over time as crypto markets develop and become more efficient. A simple trading strategy generates large Sharpe ratios even for investors paying the highest trading costs on Binance, which is currently the largest crypto exchange by volume.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v4</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2023-07-14T22:15:07Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures -- swap contracts that never expire -- are the most popular derivative traded in cryptocurrency markets, with more than \$100 billion traded daily. Perpetuals provide investors with leveraged exposure to cryptocurrencies, which does not require rollover or direct cryptocurrency holding. To keep the gap between perpetual futures and spot prices small, long position holders periodically pay short position holders a funding rate proportional to this gap. The funding rate incentivizes trades that tend to narrow the futures-spot gap. But unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price of their underlying asset at any time, and familiar no-arbitrage prices for perpetuals are not available, as the contracts have no expiry date to enforce arbitrage. Here, using a weaker notion of random-maturity arbitrage, we derive no-arbitrage prices for perpetual futures in frictionless markets and no-arbitrage bounds for markets with trading costs. These no-arbitrage prices provide a valuable benchmark for perpetual futures and simultaneously prescribe a strategy to exploit divergence from these fundamental values. Empirically, we find that deviations of crypto perpetual futures from no-arbitrage prices are considerably larger than those documented in traditional currency markets. These deviations comove across cryptocurrencies and diminish over time as crypto markets develop and become more efficient. A simple trading strategy generates large Sharpe ratios even for investors paying the highest trading costs on Binance, which is currently the largest crypto exchange by volume.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.06888v5</id>
+    <title>Fundamentals of Perpetual Futures</title>
+    <updated>2024-06-29T04:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2212.06888v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.06888v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perpetual futures -- swap contracts that never expire -- are the most popular derivative traded in cryptocurrency markets, with more than $100 billion traded daily. Perpetuals provide investors with leveraged exposure to cryptocurrencies, which does not require rollover or direct cryptocurrency holding. To keep the gap between perpetual futures and spot prices small, long position holders periodically pay short position holders a funding rate proportional to this gap. The funding rate incentivizes trades that tend to narrow the futures-spot gap. But unlike fixed-maturity futures, perpetuals are not guaranteed to converge to the spot price of their underlying asset at any time, and familiar no-arbitrage prices for perpetuals are not available, as the contracts have no expiry date to enforce arbitrage. Here, using a weaker notion of random-maturity arbitrage, we derive no-arbitrage prices for perpetual futures in frictionless markets and no-arbitrage bounds for markets with trading costs. These no-arbitrage prices provide a valuable benchmark for perpetual futures and simultaneously prescribe a strategy to exploit divergence from these fundamental values. Empirically, we find that deviations of crypto perpetual futures from no-arbitrage prices are considerably larger than those documented in traditional currency markets. These deviations comove across cryptocurrencies and diminish over time as crypto markets develop and become more efficient. A simple trading strategy generates large Sharpe ratios even for investors paying the highest trading costs on Binance, which is currently the largest crypto exchange by volume.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-13T20:19:14Z</published>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+    <author>
+      <name>Asaf Manela</name>
+    </author>
+    <author>
+      <name>Omri Ross</name>
+    </author>
+    <author>
+      <name>Victor von Wachter</name>
+    </author>
+  </entry>
+</feed>

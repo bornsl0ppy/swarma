@@ -1,0 +1,28 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Data (potentially large, sensitive)
+data/
+
+# Conda / venv
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# LangGraph / LangSmith cache
+.langgraph/
+
+# Local MCP connector config and run logs
+.mcp.json
+logs/

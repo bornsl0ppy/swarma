@@ -1,0 +1,29 @@
+# Installed but never enabled by install-host.sh: window 1 runs only after phase 9 and its refreeze. Enabling it then
+# adds a drop-in, /etc/systemd/system/schwarma-runner.service.d/snapshot.conf, setting WINDOW_MANIFEST_SHA256 to the
+# hash of window 1's exploration snapshot.
+[Unit]
+Description=Run window 1's research campaigns
+Wants=postgresql@18-schwarma.service
+After=postgresql@18-schwarma.service
+StartLimitIntervalSec=1h
+StartLimitBurst=5
+OnFailure=schwarma-alert@%n.service
+
+[Service]
+Type=simple
+User=schwarma-explore
+WorkingDirectory=/opt/schwarma
+Environment=PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+ExecStart=/opt/schwarma/.venv/bin/python -m swarms.trading.loop --window window-1 \
+    --snapshot /srv/schwarma/data/historical/binance/exploration/window-1 --manifest-sha256 ${WINDOW_MANIFEST_SHA256}
+Restart=on-failure
+RestartSec=60
+RestartPreventExitStatus=77 78
+OOMScoreAdjust=900
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+Slice=schwarma.slice
+
+[Install]
+WantedBy=multi-user.target
